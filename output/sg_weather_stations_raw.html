@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_995ed195b13024a19b1c6a138839e343 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_995ed195b13024a19b1c6a138839e343" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_995ed195b13024a19b1c6a138839e343 = L.map(
+                "map_995ed195b13024a19b1c6a138839e343",
+                {
+                    center: [1.352, 103.8198],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_edaa44ba7eedfbf8de1afbefb1f77b65 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_edaa44ba7eedfbf8de1afbefb1f77b65.addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+            var marker_1b90d24f332556d3e817f10673bee948 = L.marker(
+                [1.375, 103.839],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_40b7a496b8eebfef9f389e5f313914a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3354ecc094cd4789e222664c2429b8ad = $(`<div id="html_3354ecc094cd4789e222664c2429b8ad" style="width: 100.0%; height: 100.0%;">Ang Mo Kio: Partly Cloudy (Night)</div>`)[0];
+                popup_40b7a496b8eebfef9f389e5f313914a4.setContent(html_3354ecc094cd4789e222664c2429b8ad);
+            
+        
+
+        marker_1b90d24f332556d3e817f10673bee948.bindPopup(popup_40b7a496b8eebfef9f389e5f313914a4)
+        ;
+
+        
+    
+    
+            marker_1b90d24f332556d3e817f10673bee948.bindTooltip(
+                `<div>
+                     Ang Mo Kio
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d80d96f7dbbb10b4cedcfabe3d8042aa = L.marker(
+                [1.321, 103.924],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_0dc7414e17acb72da7a056798c2a826e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b4da78192c90e2d8aad3efa502b72c6 = $(`<div id="html_3b4da78192c90e2d8aad3efa502b72c6" style="width: 100.0%; height: 100.0%;">Bedok: Partly Cloudy (Night)</div>`)[0];
+                popup_0dc7414e17acb72da7a056798c2a826e.setContent(html_3b4da78192c90e2d8aad3efa502b72c6);
+            
+        
+
+        marker_d80d96f7dbbb10b4cedcfabe3d8042aa.bindPopup(popup_0dc7414e17acb72da7a056798c2a826e)
+        ;
+
+        
+    
+    
+            marker_d80d96f7dbbb10b4cedcfabe3d8042aa.bindTooltip(
+                `<div>
+                     Bedok
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ec718064ae95ec4e0c93f2b0457068dd = L.marker(
+                [1.350772, 103.839],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_a22fc45af165b75c06ed3bfbb00a5509 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7896bae11dc42fa5007161eef774b559 = $(`<div id="html_7896bae11dc42fa5007161eef774b559" style="width: 100.0%; height: 100.0%;">Bishan: Partly Cloudy (Night)</div>`)[0];
+                popup_a22fc45af165b75c06ed3bfbb00a5509.setContent(html_7896bae11dc42fa5007161eef774b559);
+            
+        
+
+        marker_ec718064ae95ec4e0c93f2b0457068dd.bindPopup(popup_a22fc45af165b75c06ed3bfbb00a5509)
+        ;
+
+        
+    
+    
+            marker_ec718064ae95ec4e0c93f2b0457068dd.bindTooltip(
+                `<div>
+                     Bishan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bd2d09c79b7387269647d052ffe31127 = L.marker(
+                [1.304, 103.701],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_440a1dbf096f35e83e13dcc4b3e8b5a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f50a9e9723dfc136cb6cfd16e49ad83d = $(`<div id="html_f50a9e9723dfc136cb6cfd16e49ad83d" style="width: 100.0%; height: 100.0%;">Boon Lay: Partly Cloudy (Night)</div>`)[0];
+                popup_440a1dbf096f35e83e13dcc4b3e8b5a9.setContent(html_f50a9e9723dfc136cb6cfd16e49ad83d);
+            
+        
+
+        marker_bd2d09c79b7387269647d052ffe31127.bindPopup(popup_440a1dbf096f35e83e13dcc4b3e8b5a9)
+        ;
+
+        
+    
+    
+            marker_bd2d09c79b7387269647d052ffe31127.bindTooltip(
+                `<div>
+                     Boon Lay
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3cf4cd6a7ccb15813b81efbb1f1157bf = L.marker(
+                [1.353, 103.754],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_10ec111861e4ff8d33bce526c3deeb7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9fd14a2bb9a7bfe642c3ed792996acf2 = $(`<div id="html_9fd14a2bb9a7bfe642c3ed792996acf2" style="width: 100.0%; height: 100.0%;">Bukit Batok: Partly Cloudy (Night)</div>`)[0];
+                popup_10ec111861e4ff8d33bce526c3deeb7f.setContent(html_9fd14a2bb9a7bfe642c3ed792996acf2);
+            
+        
+
+        marker_3cf4cd6a7ccb15813b81efbb1f1157bf.bindPopup(popup_10ec111861e4ff8d33bce526c3deeb7f)
+        ;
+
+        
+    
+    
+            marker_3cf4cd6a7ccb15813b81efbb1f1157bf.bindTooltip(
+                `<div>
+                     Bukit Batok
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_499e73da20b0f892c339db96d05c031c = L.marker(
+                [1.277, 103.819],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_f3b144518de09a87cd0852bdf4205b7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f1256a3e35b09d76bcd9bb848cb99d5 = $(`<div id="html_9f1256a3e35b09d76bcd9bb848cb99d5" style="width: 100.0%; height: 100.0%;">Bukit Merah: Partly Cloudy (Night)</div>`)[0];
+                popup_f3b144518de09a87cd0852bdf4205b7d.setContent(html_9f1256a3e35b09d76bcd9bb848cb99d5);
+            
+        
+
+        marker_499e73da20b0f892c339db96d05c031c.bindPopup(popup_f3b144518de09a87cd0852bdf4205b7d)
+        ;
+
+        
+    
+    
+            marker_499e73da20b0f892c339db96d05c031c.bindTooltip(
+                `<div>
+                     Bukit Merah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_987c75e5c540df6ff147fc06201f7a5e = L.marker(
+                [1.362, 103.77195],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_e5cf95b6713cdb2a27bb1098094ca118 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5300aded5fd12d6d13b89943977b10ff = $(`<div id="html_5300aded5fd12d6d13b89943977b10ff" style="width: 100.0%; height: 100.0%;">Bukit Panjang: Partly Cloudy (Night)</div>`)[0];
+                popup_e5cf95b6713cdb2a27bb1098094ca118.setContent(html_5300aded5fd12d6d13b89943977b10ff);
+            
+        
+
+        marker_987c75e5c540df6ff147fc06201f7a5e.bindPopup(popup_e5cf95b6713cdb2a27bb1098094ca118)
+        ;
+
+        
+    
+    
+            marker_987c75e5c540df6ff147fc06201f7a5e.bindTooltip(
+                `<div>
+                     Bukit Panjang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9f98fbc00d8c948d5b89ade67c5756fd = L.marker(
+                [1.325, 103.791],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_714a394b3e14e96ece4f93549d96aa92 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05a00374629f03a30b7508b2608b1e8a = $(`<div id="html_05a00374629f03a30b7508b2608b1e8a" style="width: 100.0%; height: 100.0%;">Bukit Timah: Partly Cloudy (Night)</div>`)[0];
+                popup_714a394b3e14e96ece4f93549d96aa92.setContent(html_05a00374629f03a30b7508b2608b1e8a);
+            
+        
+
+        marker_9f98fbc00d8c948d5b89ade67c5756fd.bindPopup(popup_714a394b3e14e96ece4f93549d96aa92)
+        ;
+
+        
+    
+    
+            marker_9f98fbc00d8c948d5b89ade67c5756fd.bindTooltip(
+                `<div>
+                     Bukit Timah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_02fd4b739d225c80106e4daa6a052bd9 = L.marker(
+                [1.38, 103.805],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_23fb1499abd78d7347858fadb9ec8583 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5f8eb2c60f27ecd582ea00e6c2c963bb = $(`<div id="html_5f8eb2c60f27ecd582ea00e6c2c963bb" style="width: 100.0%; height: 100.0%;">Central Water Catchment: Partly Cloudy (Night)</div>`)[0];
+                popup_23fb1499abd78d7347858fadb9ec8583.setContent(html_5f8eb2c60f27ecd582ea00e6c2c963bb);
+            
+        
+
+        marker_02fd4b739d225c80106e4daa6a052bd9.bindPopup(popup_23fb1499abd78d7347858fadb9ec8583)
+        ;
+
+        
+    
+    
+            marker_02fd4b739d225c80106e4daa6a052bd9.bindTooltip(
+                `<div>
+                     Central Water Catchment
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6554309a267201ab09bfcd1e17dcfe83 = L.marker(
+                [1.357, 103.987],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_0a588fdb2db3d0075c37a49d049d07fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddde968871e6a38ee83a8146df5b7231 = $(`<div id="html_ddde968871e6a38ee83a8146df5b7231" style="width: 100.0%; height: 100.0%;">Changi: Partly Cloudy (Night)</div>`)[0];
+                popup_0a588fdb2db3d0075c37a49d049d07fa.setContent(html_ddde968871e6a38ee83a8146df5b7231);
+            
+        
+
+        marker_6554309a267201ab09bfcd1e17dcfe83.bindPopup(popup_0a588fdb2db3d0075c37a49d049d07fa)
+        ;
+
+        
+    
+    
+            marker_6554309a267201ab09bfcd1e17dcfe83.bindTooltip(
+                `<div>
+                     Changi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_70637f42109d2f9226363bd4f089559f = L.marker(
+                [1.377, 103.745],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_9d853ba93fea33ffbde2c194564513b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18a40d0c66b74a5bf1a07e15edc240df = $(`<div id="html_18a40d0c66b74a5bf1a07e15edc240df" style="width: 100.0%; height: 100.0%;">Choa Chu Kang: Partly Cloudy (Night)</div>`)[0];
+                popup_9d853ba93fea33ffbde2c194564513b0.setContent(html_18a40d0c66b74a5bf1a07e15edc240df);
+            
+        
+
+        marker_70637f42109d2f9226363bd4f089559f.bindPopup(popup_9d853ba93fea33ffbde2c194564513b0)
+        ;
+
+        
+    
+    
+            marker_70637f42109d2f9226363bd4f089559f.bindTooltip(
+                `<div>
+                     Choa Chu Kang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_261f733b893ff69a85481a39493b44a2 = L.marker(
+                [1.292, 103.844],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_c8e2ae308521eece6e725c3531f9bff2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bba1542df1956ce6e66265ec76e716ed = $(`<div id="html_bba1542df1956ce6e66265ec76e716ed" style="width: 100.0%; height: 100.0%;">City: Partly Cloudy (Night)</div>`)[0];
+                popup_c8e2ae308521eece6e725c3531f9bff2.setContent(html_bba1542df1956ce6e66265ec76e716ed);
+            
+        
+
+        marker_261f733b893ff69a85481a39493b44a2.bindPopup(popup_c8e2ae308521eece6e725c3531f9bff2)
+        ;
+
+        
+    
+    
+            marker_261f733b893ff69a85481a39493b44a2.bindTooltip(
+                `<div>
+                     City
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bf614bfed327cc4911c22ac663ac9472 = L.marker(
+                [1.315, 103.76],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_643bf4a600b167bc31cc47b9501f12b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd0dc81cad3f29e6fa598295792e8765 = $(`<div id="html_cd0dc81cad3f29e6fa598295792e8765" style="width: 100.0%; height: 100.0%;">Clementi: Partly Cloudy (Night)</div>`)[0];
+                popup_643bf4a600b167bc31cc47b9501f12b2.setContent(html_cd0dc81cad3f29e6fa598295792e8765);
+            
+        
+
+        marker_bf614bfed327cc4911c22ac663ac9472.bindPopup(popup_643bf4a600b167bc31cc47b9501f12b2)
+        ;
+
+        
+    
+    
+            marker_bf614bfed327cc4911c22ac663ac9472.bindTooltip(
+                `<div>
+                     Clementi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e5f117cc2c3b2cef578acc19d4e9016b = L.marker(
+                [1.318, 103.884],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_a84d7bc57257769014ebbfe3b3a64051 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b735a1d6f64f5e95116551d721326e26 = $(`<div id="html_b735a1d6f64f5e95116551d721326e26" style="width: 100.0%; height: 100.0%;">Geylang: Partly Cloudy (Night)</div>`)[0];
+                popup_a84d7bc57257769014ebbfe3b3a64051.setContent(html_b735a1d6f64f5e95116551d721326e26);
+            
+        
+
+        marker_e5f117cc2c3b2cef578acc19d4e9016b.bindPopup(popup_a84d7bc57257769014ebbfe3b3a64051)
+        ;
+
+        
+    
+    
+            marker_e5f117cc2c3b2cef578acc19d4e9016b.bindTooltip(
+                `<div>
+                     Geylang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1138dc68bd82825a1e4f8fe99453081f = L.marker(
+                [1.361218, 103.886],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_1c2be7ab01fe87a900d1f9ab692c807d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e580c6e6138547ebd2bdbfbca2be68c7 = $(`<div id="html_e580c6e6138547ebd2bdbfbca2be68c7" style="width: 100.0%; height: 100.0%;">Hougang: Partly Cloudy (Night)</div>`)[0];
+                popup_1c2be7ab01fe87a900d1f9ab692c807d.setContent(html_e580c6e6138547ebd2bdbfbca2be68c7);
+            
+        
+
+        marker_1138dc68bd82825a1e4f8fe99453081f.bindPopup(popup_1c2be7ab01fe87a900d1f9ab692c807d)
+        ;
+
+        
+    
+    
+            marker_1138dc68bd82825a1e4f8fe99453081f.bindTooltip(
+                `<div>
+                     Hougang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_97188d33811ab38b2782e9b4560bdc56 = L.marker(
+                [1.347, 103.67],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_d535dd085a39194586a3d5ea3c7b6efd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aeb80d28a2122b1b7d52f5e3c523096 = $(`<div id="html_1aeb80d28a2122b1b7d52f5e3c523096" style="width: 100.0%; height: 100.0%;">Jalan Bahar: Partly Cloudy (Night)</div>`)[0];
+                popup_d535dd085a39194586a3d5ea3c7b6efd.setContent(html_1aeb80d28a2122b1b7d52f5e3c523096);
+            
+        
+
+        marker_97188d33811ab38b2782e9b4560bdc56.bindPopup(popup_d535dd085a39194586a3d5ea3c7b6efd)
+        ;
+
+        
+    
+    
+            marker_97188d33811ab38b2782e9b4560bdc56.bindTooltip(
+                `<div>
+                     Jalan Bahar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a725bb8ef71f6f9f20d6e572ec71ef8c = L.marker(
+                [1.326, 103.737],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_1e0d88bb8e3ff6e62a7685c4604f23e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97999e4256dad99ef5aedad689bd45ed = $(`<div id="html_97999e4256dad99ef5aedad689bd45ed" style="width: 100.0%; height: 100.0%;">Jurong East: Partly Cloudy (Night)</div>`)[0];
+                popup_1e0d88bb8e3ff6e62a7685c4604f23e3.setContent(html_97999e4256dad99ef5aedad689bd45ed);
+            
+        
+
+        marker_a725bb8ef71f6f9f20d6e572ec71ef8c.bindPopup(popup_1e0d88bb8e3ff6e62a7685c4604f23e3)
+        ;
+
+        
+    
+    
+            marker_a725bb8ef71f6f9f20d6e572ec71ef8c.bindTooltip(
+                `<div>
+                     Jurong East
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_908666d4c33ee9e92e87512ec19a7b03 = L.marker(
+                [1.266, 103.699],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_c96e8b31d8cd46bea2e800894558137f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52016993f795191c70411f9edefd2d9d = $(`<div id="html_52016993f795191c70411f9edefd2d9d" style="width: 100.0%; height: 100.0%;">Jurong Island: Partly Cloudy (Night)</div>`)[0];
+                popup_c96e8b31d8cd46bea2e800894558137f.setContent(html_52016993f795191c70411f9edefd2d9d);
+            
+        
+
+        marker_908666d4c33ee9e92e87512ec19a7b03.bindPopup(popup_c96e8b31d8cd46bea2e800894558137f)
+        ;
+
+        
+    
+    
+            marker_908666d4c33ee9e92e87512ec19a7b03.bindTooltip(
+                `<div>
+                     Jurong Island
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ffd5ad33f1360418e5a2162d94d12def = L.marker(
+                [1.34039, 103.705],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_846c5ab592d6e598c821985e3341e039 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c6ab76c3c6dd9dcdbe075e56d58faf3 = $(`<div id="html_4c6ab76c3c6dd9dcdbe075e56d58faf3" style="width: 100.0%; height: 100.0%;">Jurong West: Partly Cloudy (Night)</div>`)[0];
+                popup_846c5ab592d6e598c821985e3341e039.setContent(html_4c6ab76c3c6dd9dcdbe075e56d58faf3);
+            
+        
+
+        marker_ffd5ad33f1360418e5a2162d94d12def.bindPopup(popup_846c5ab592d6e598c821985e3341e039)
+        ;
+
+        
+    
+    
+            marker_ffd5ad33f1360418e5a2162d94d12def.bindTooltip(
+                `<div>
+                     Jurong West
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_28c422405a42550f2ee295732c55ab6e = L.marker(
+                [1.312, 103.862],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_5e766c0885bbda3b80631cd3fef55caf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0bd9ab38b0b68fa7402e496810c516e = $(`<div id="html_d0bd9ab38b0b68fa7402e496810c516e" style="width: 100.0%; height: 100.0%;">Kallang: Partly Cloudy (Night)</div>`)[0];
+                popup_5e766c0885bbda3b80631cd3fef55caf.setContent(html_d0bd9ab38b0b68fa7402e496810c516e);
+            
+        
+
+        marker_28c422405a42550f2ee295732c55ab6e.bindPopup(popup_5e766c0885bbda3b80631cd3fef55caf)
+        ;
+
+        
+    
+    
+            marker_28c422405a42550f2ee295732c55ab6e.bindTooltip(
+                `<div>
+                     Kallang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6ab8f78768505ded371cf7c45ea9af0a = L.marker(
+                [1.423, 103.717332],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_570ef23d636206b34bcc7e5795a8250b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_489f4ad044eed8d14c2f758e19d33e30 = $(`<div id="html_489f4ad044eed8d14c2f758e19d33e30" style="width: 100.0%; height: 100.0%;">Lim Chu Kang: Partly Cloudy (Night)</div>`)[0];
+                popup_570ef23d636206b34bcc7e5795a8250b.setContent(html_489f4ad044eed8d14c2f758e19d33e30);
+            
+        
+
+        marker_6ab8f78768505ded371cf7c45ea9af0a.bindPopup(popup_570ef23d636206b34bcc7e5795a8250b)
+        ;
+
+        
+    
+    
+            marker_6ab8f78768505ded371cf7c45ea9af0a.bindTooltip(
+                `<div>
+                     Lim Chu Kang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ac2fa3556dfe30a3546f598fba9a0116 = L.marker(
+                [1.419, 103.812],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_9f9e320447063850eb290362e3d9cc9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20466ed3c3e521988a9e25133102d5a3 = $(`<div id="html_20466ed3c3e521988a9e25133102d5a3" style="width: 100.0%; height: 100.0%;">Mandai: Partly Cloudy (Night)</div>`)[0];
+                popup_9f9e320447063850eb290362e3d9cc9e.setContent(html_20466ed3c3e521988a9e25133102d5a3);
+            
+        
+
+        marker_ac2fa3556dfe30a3546f598fba9a0116.bindPopup(popup_9f9e320447063850eb290362e3d9cc9e)
+        ;
+
+        
+    
+    
+            marker_ac2fa3556dfe30a3546f598fba9a0116.bindTooltip(
+                `<div>
+                     Mandai
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0093bae1f1b5d05aa5869225f11997bf = L.marker(
+                [1.297, 103.891],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_3f02e21c5ec590f482ad3c3fe70fd5ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aeb151936faa82298009f9fc621ab649 = $(`<div id="html_aeb151936faa82298009f9fc621ab649" style="width: 100.0%; height: 100.0%;">Marine Parade: Partly Cloudy (Night)</div>`)[0];
+                popup_3f02e21c5ec590f482ad3c3fe70fd5ee.setContent(html_aeb151936faa82298009f9fc621ab649);
+            
+        
+
+        marker_0093bae1f1b5d05aa5869225f11997bf.bindPopup(popup_3f02e21c5ec590f482ad3c3fe70fd5ee)
+        ;
+
+        
+    
+    
+            marker_0093bae1f1b5d05aa5869225f11997bf.bindTooltip(
+                `<div>
+                     Marine Parade
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0bc1d373efcaacae3e40a8254947b294 = L.marker(
+                [1.327, 103.826],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_cb0d2871676e52e4d0eb4be5a658d09f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5640b5c27178568e02dbb624b4bc9193 = $(`<div id="html_5640b5c27178568e02dbb624b4bc9193" style="width: 100.0%; height: 100.0%;">Novena: Partly Cloudy (Night)</div>`)[0];
+                popup_cb0d2871676e52e4d0eb4be5a658d09f.setContent(html_5640b5c27178568e02dbb624b4bc9193);
+            
+        
+
+        marker_0bc1d373efcaacae3e40a8254947b294.bindPopup(popup_cb0d2871676e52e4d0eb4be5a658d09f)
+        ;
+
+        
+    
+    
+            marker_0bc1d373efcaacae3e40a8254947b294.bindTooltip(
+                `<div>
+                     Novena
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b44becdcdba8203e89228ed29cc65bec = L.marker(
+                [1.37, 103.948],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_116f3076452b40c6fb5ee6c031bf8512 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f34ccaff7d289f07e6e6204e1654764e = $(`<div id="html_f34ccaff7d289f07e6e6204e1654764e" style="width: 100.0%; height: 100.0%;">Pasir Ris: Partly Cloudy (Night)</div>`)[0];
+                popup_116f3076452b40c6fb5ee6c031bf8512.setContent(html_f34ccaff7d289f07e6e6204e1654764e);
+            
+        
+
+        marker_b44becdcdba8203e89228ed29cc65bec.bindPopup(popup_116f3076452b40c6fb5ee6c031bf8512)
+        ;
+
+        
+    
+    
+            marker_b44becdcdba8203e89228ed29cc65bec.bindTooltip(
+                `<div>
+                     Pasir Ris
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_eccbcc11cea66a4c2db90f764ba9e329 = L.marker(
+                [1.358, 103.914],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_14beee675a2d8b31b709e722146a55a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb5929a87f67e6145ae719928d587936 = $(`<div id="html_eb5929a87f67e6145ae719928d587936" style="width: 100.0%; height: 100.0%;">Paya Lebar: Partly Cloudy (Night)</div>`)[0];
+                popup_14beee675a2d8b31b709e722146a55a9.setContent(html_eb5929a87f67e6145ae719928d587936);
+            
+        
+
+        marker_eccbcc11cea66a4c2db90f764ba9e329.bindPopup(popup_14beee675a2d8b31b709e722146a55a9)
+        ;
+
+        
+    
+    
+            marker_eccbcc11cea66a4c2db90f764ba9e329.bindTooltip(
+                `<div>
+                     Paya Lebar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_64559d55eefaf470bed7b45cc1d2dcf2 = L.marker(
+                [1.315, 103.675],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_b934e414dde25ad2c8c04eab8b8e753a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd019d1830d4d2e8f2b9fb0f288759cb = $(`<div id="html_cd019d1830d4d2e8f2b9fb0f288759cb" style="width: 100.0%; height: 100.0%;">Pioneer: Partly Cloudy (Night)</div>`)[0];
+                popup_b934e414dde25ad2c8c04eab8b8e753a.setContent(html_cd019d1830d4d2e8f2b9fb0f288759cb);
+            
+        
+
+        marker_64559d55eefaf470bed7b45cc1d2dcf2.bindPopup(popup_b934e414dde25ad2c8c04eab8b8e753a)
+        ;
+
+        
+    
+    
+            marker_64559d55eefaf470bed7b45cc1d2dcf2.bindTooltip(
+                `<div>
+                     Pioneer
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c556396887f930890374ea2c65b7e3f4 = L.marker(
+                [1.403, 104.053],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_07c8e6793e79bb31bd04218ddd672ced = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9f8d30ee72ee3c8b3d3a2eca6bfdba5 = $(`<div id="html_b9f8d30ee72ee3c8b3d3a2eca6bfdba5" style="width: 100.0%; height: 100.0%;">Pulau Tekong: Partly Cloudy (Night)</div>`)[0];
+                popup_07c8e6793e79bb31bd04218ddd672ced.setContent(html_b9f8d30ee72ee3c8b3d3a2eca6bfdba5);
+            
+        
+
+        marker_c556396887f930890374ea2c65b7e3f4.bindPopup(popup_07c8e6793e79bb31bd04218ddd672ced)
+        ;
+
+        
+    
+    
+            marker_c556396887f930890374ea2c65b7e3f4.bindTooltip(
+                `<div>
+                     Pulau Tekong
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e66edec8a4c1111866a143378543fe38 = L.marker(
+                [1.404, 103.96],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_aab0088141b3eee7598a53a732934a60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e974e658f082fe101db146e399301f1 = $(`<div id="html_4e974e658f082fe101db146e399301f1" style="width: 100.0%; height: 100.0%;">Pulau Ubin: Partly Cloudy (Night)</div>`)[0];
+                popup_aab0088141b3eee7598a53a732934a60.setContent(html_4e974e658f082fe101db146e399301f1);
+            
+        
+
+        marker_e66edec8a4c1111866a143378543fe38.bindPopup(popup_aab0088141b3eee7598a53a732934a60)
+        ;
+
+        
+    
+    
+            marker_e66edec8a4c1111866a143378543fe38.bindTooltip(
+                `<div>
+                     Pulau Ubin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_792f5ac397dc57e0a2b14e6a5ffde798 = L.marker(
+                [1.401, 103.904],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_b20b464331aba8a970c5fe74ce65e754 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_458da8470baf155c708e515a18b7b9a1 = $(`<div id="html_458da8470baf155c708e515a18b7b9a1" style="width: 100.0%; height: 100.0%;">Punggol: Partly Cloudy (Night)</div>`)[0];
+                popup_b20b464331aba8a970c5fe74ce65e754.setContent(html_458da8470baf155c708e515a18b7b9a1);
+            
+        
+
+        marker_792f5ac397dc57e0a2b14e6a5ffde798.bindPopup(popup_b20b464331aba8a970c5fe74ce65e754)
+        ;
+
+        
+    
+    
+            marker_792f5ac397dc57e0a2b14e6a5ffde798.bindTooltip(
+                `<div>
+                     Punggol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_376afe81be977a78491b440acc4ace41 = L.marker(
+                [1.291, 103.78576],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_75c43c8c8748c1e90424b58a45639d04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a039d0d9126771ca37ced88afcfbd499 = $(`<div id="html_a039d0d9126771ca37ced88afcfbd499" style="width: 100.0%; height: 100.0%;">Queenstown: Partly Cloudy (Night)</div>`)[0];
+                popup_75c43c8c8748c1e90424b58a45639d04.setContent(html_a039d0d9126771ca37ced88afcfbd499);
+            
+        
+
+        marker_376afe81be977a78491b440acc4ace41.bindPopup(popup_75c43c8c8748c1e90424b58a45639d04)
+        ;
+
+        
+    
+    
+            marker_376afe81be977a78491b440acc4ace41.bindTooltip(
+                `<div>
+                     Queenstown
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_937bab4d9a6f065a861d47236c9383fb = L.marker(
+                [1.404, 103.869],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_5bed18b507e6a39171f35a1089b9e0c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c94268146269d8fd24d3c926ca3f1e0b = $(`<div id="html_c94268146269d8fd24d3c926ca3f1e0b" style="width: 100.0%; height: 100.0%;">Seletar: Partly Cloudy (Night)</div>`)[0];
+                popup_5bed18b507e6a39171f35a1089b9e0c3.setContent(html_c94268146269d8fd24d3c926ca3f1e0b);
+            
+        
+
+        marker_937bab4d9a6f065a861d47236c9383fb.bindPopup(popup_5bed18b507e6a39171f35a1089b9e0c3)
+        ;
+
+        
+    
+    
+            marker_937bab4d9a6f065a861d47236c9383fb.bindTooltip(
+                `<div>
+                     Seletar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6ae6b970df2de4bb0c8d01c0ba6da6f1 = L.marker(
+                [1.445, 103.818495],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_ba2aa84bd1ecb0a96db3d87fa0236a55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba26a3744cb63c13f1858fb05bfa2ece = $(`<div id="html_ba26a3744cb63c13f1858fb05bfa2ece" style="width: 100.0%; height: 100.0%;">Sembawang: Partly Cloudy (Night)</div>`)[0];
+                popup_ba2aa84bd1ecb0a96db3d87fa0236a55.setContent(html_ba26a3744cb63c13f1858fb05bfa2ece);
+            
+        
+
+        marker_6ae6b970df2de4bb0c8d01c0ba6da6f1.bindPopup(popup_ba2aa84bd1ecb0a96db3d87fa0236a55)
+        ;
+
+        
+    
+    
+            marker_6ae6b970df2de4bb0c8d01c0ba6da6f1.bindTooltip(
+                `<div>
+                     Sembawang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_93af8529c063b1140d7d2360c43d4958 = L.marker(
+                [1.384, 103.891443],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_923ce9c0bacf31eecb52a2773fdb0ad6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cec7f9aea55c8333a4f9f23f27dc6d7 = $(`<div id="html_3cec7f9aea55c8333a4f9f23f27dc6d7" style="width: 100.0%; height: 100.0%;">Sengkang: Partly Cloudy (Night)</div>`)[0];
+                popup_923ce9c0bacf31eecb52a2773fdb0ad6.setContent(html_3cec7f9aea55c8333a4f9f23f27dc6d7);
+            
+        
+
+        marker_93af8529c063b1140d7d2360c43d4958.bindPopup(popup_923ce9c0bacf31eecb52a2773fdb0ad6)
+        ;
+
+        
+    
+    
+            marker_93af8529c063b1140d7d2360c43d4958.bindTooltip(
+                `<div>
+                     Sengkang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e84ee3d6c66df956e1831689d4abe2ff = L.marker(
+                [1.243, 103.832],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_cc5049102a69cd7c5a098e7322bca24c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3554005355aac02073b80ee3ba478e0e = $(`<div id="html_3554005355aac02073b80ee3ba478e0e" style="width: 100.0%; height: 100.0%;">Sentosa: Partly Cloudy (Night)</div>`)[0];
+                popup_cc5049102a69cd7c5a098e7322bca24c.setContent(html_3554005355aac02073b80ee3ba478e0e);
+            
+        
+
+        marker_e84ee3d6c66df956e1831689d4abe2ff.bindPopup(popup_cc5049102a69cd7c5a098e7322bca24c)
+        ;
+
+        
+    
+    
+            marker_e84ee3d6c66df956e1831689d4abe2ff.bindTooltip(
+                `<div>
+                     Sentosa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8248adb12455694fa5f9c7a43b1beb74 = L.marker(
+                [1.357, 103.865],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_1e35a0e8a11e2f0d3d91a2f2b38b15c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_adb71179dea146a9ff2a9f22c6a35eab = $(`<div id="html_adb71179dea146a9ff2a9f22c6a35eab" style="width: 100.0%; height: 100.0%;">Serangoon: Partly Cloudy (Night)</div>`)[0];
+                popup_1e35a0e8a11e2f0d3d91a2f2b38b15c2.setContent(html_adb71179dea146a9ff2a9f22c6a35eab);
+            
+        
+
+        marker_8248adb12455694fa5f9c7a43b1beb74.bindPopup(popup_1e35a0e8a11e2f0d3d91a2f2b38b15c2)
+        ;
+
+        
+    
+    
+            marker_8248adb12455694fa5f9c7a43b1beb74.bindTooltip(
+                `<div>
+                     Serangoon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_23a461f77da5fb5a9dcf23ccf497f168 = L.marker(
+                [1.208, 103.842],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_8394deff74fd4441eb5f6af5369ff201 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0357c55da853da9406f47a1c5a866eb0 = $(`<div id="html_0357c55da853da9406f47a1c5a866eb0" style="width: 100.0%; height: 100.0%;">Southern Islands: Partly Cloudy (Night)</div>`)[0];
+                popup_8394deff74fd4441eb5f6af5369ff201.setContent(html_0357c55da853da9406f47a1c5a866eb0);
+            
+        
+
+        marker_23a461f77da5fb5a9dcf23ccf497f168.bindPopup(popup_8394deff74fd4441eb5f6af5369ff201)
+        ;
+
+        
+    
+    
+            marker_23a461f77da5fb5a9dcf23ccf497f168.bindTooltip(
+                `<div>
+                     Southern Islands
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9510898c7d0b02a29895db47840d7e8f = L.marker(
+                [1.413, 103.756],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_1775f48896987b9aa573f697381a4403 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84ce9cbe0460c2c2c95eedec71cf6cf5 = $(`<div id="html_84ce9cbe0460c2c2c95eedec71cf6cf5" style="width: 100.0%; height: 100.0%;">Sungei Kadut: Partly Cloudy (Night)</div>`)[0];
+                popup_1775f48896987b9aa573f697381a4403.setContent(html_84ce9cbe0460c2c2c95eedec71cf6cf5);
+            
+        
+
+        marker_9510898c7d0b02a29895db47840d7e8f.bindPopup(popup_1775f48896987b9aa573f697381a4403)
+        ;
+
+        
+    
+    
+            marker_9510898c7d0b02a29895db47840d7e8f.bindTooltip(
+                `<div>
+                     Sungei Kadut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e3885e48aff0dfe17bcc7946aad89080 = L.marker(
+                [1.345, 103.944],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_3401c157186f03002af908f9b9d6b10d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecaed9fe9e3409d0ca6c285c50982744 = $(`<div id="html_ecaed9fe9e3409d0ca6c285c50982744" style="width: 100.0%; height: 100.0%;">Tampines: Partly Cloudy (Night)</div>`)[0];
+                popup_3401c157186f03002af908f9b9d6b10d.setContent(html_ecaed9fe9e3409d0ca6c285c50982744);
+            
+        
+
+        marker_e3885e48aff0dfe17bcc7946aad89080.bindPopup(popup_3401c157186f03002af908f9b9d6b10d)
+        ;
+
+        
+    
+    
+            marker_e3885e48aff0dfe17bcc7946aad89080.bindTooltip(
+                `<div>
+                     Tampines
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_43260b7c5a2346f90c6073d76c33e9d1 = L.marker(
+                [1.308, 103.813],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_01ce47e45b2be41bbef63d64e865ac49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46c6726045b2245e9c396065bf8d3135 = $(`<div id="html_46c6726045b2245e9c396065bf8d3135" style="width: 100.0%; height: 100.0%;">Tanglin: Partly Cloudy (Night)</div>`)[0];
+                popup_01ce47e45b2be41bbef63d64e865ac49.setContent(html_46c6726045b2245e9c396065bf8d3135);
+            
+        
+
+        marker_43260b7c5a2346f90c6073d76c33e9d1.bindPopup(popup_01ce47e45b2be41bbef63d64e865ac49)
+        ;
+
+        
+    
+    
+            marker_43260b7c5a2346f90c6073d76c33e9d1.bindTooltip(
+                `<div>
+                     Tanglin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9f673310c29444afc338c35968ab3df2 = L.marker(
+                [1.374, 103.715],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_f90abacd383e76e9a17a8dca5dc0de1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e94c9b0b61ff0d5d04359a1d6985fdb = $(`<div id="html_9e94c9b0b61ff0d5d04359a1d6985fdb" style="width: 100.0%; height: 100.0%;">Tengah: Partly Cloudy (Night)</div>`)[0];
+                popup_f90abacd383e76e9a17a8dca5dc0de1c.setContent(html_9e94c9b0b61ff0d5d04359a1d6985fdb);
+            
+        
+
+        marker_9f673310c29444afc338c35968ab3df2.bindPopup(popup_f90abacd383e76e9a17a8dca5dc0de1c)
+        ;
+
+        
+    
+    
+            marker_9f673310c29444afc338c35968ab3df2.bindTooltip(
+                `<div>
+                     Tengah
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0db3d0b136bb2d12fb46a345afe5d3eb = L.marker(
+                [1.334304, 103.856327],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_05a7c8ee7fcc64ea66d4c85b01fb68e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_207804e295c3203423cb4224eb70a4ae = $(`<div id="html_207804e295c3203423cb4224eb70a4ae" style="width: 100.0%; height: 100.0%;">Toa Payoh: Partly Cloudy (Night)</div>`)[0];
+                popup_05a7c8ee7fcc64ea66d4c85b01fb68e1.setContent(html_207804e295c3203423cb4224eb70a4ae);
+            
+        
+
+        marker_0db3d0b136bb2d12fb46a345afe5d3eb.bindPopup(popup_05a7c8ee7fcc64ea66d4c85b01fb68e1)
+        ;
+
+        
+    
+    
+            marker_0db3d0b136bb2d12fb46a345afe5d3eb.bindTooltip(
+                `<div>
+                     Toa Payoh
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_49b23ad07b50e6255dff5e1cbee39e69 = L.marker(
+                [1.294947, 103.635],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_135111aeb692820952ec50dd2ae7e7be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a23f943bf25ee69a245a7b0c8f43bf62 = $(`<div id="html_a23f943bf25ee69a245a7b0c8f43bf62" style="width: 100.0%; height: 100.0%;">Tuas: Partly Cloudy (Night)</div>`)[0];
+                popup_135111aeb692820952ec50dd2ae7e7be.setContent(html_a23f943bf25ee69a245a7b0c8f43bf62);
+            
+        
+
+        marker_49b23ad07b50e6255dff5e1cbee39e69.bindPopup(popup_135111aeb692820952ec50dd2ae7e7be)
+        ;
+
+        
+    
+    
+            marker_49b23ad07b50e6255dff5e1cbee39e69.bindTooltip(
+                `<div>
+                     Tuas
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e6a28ed07bbdc7f3a235c8ab5b32204a = L.marker(
+                [1.205926, 103.746],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_dbc5e68613d2127ebb28eb927a0fee50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_464cff63dd1004ceb3fb5c593862a026 = $(`<div id="html_464cff63dd1004ceb3fb5c593862a026" style="width: 100.0%; height: 100.0%;">Western Islands: Partly Cloudy (Night)</div>`)[0];
+                popup_dbc5e68613d2127ebb28eb927a0fee50.setContent(html_464cff63dd1004ceb3fb5c593862a026);
+            
+        
+
+        marker_e6a28ed07bbdc7f3a235c8ab5b32204a.bindPopup(popup_dbc5e68613d2127ebb28eb927a0fee50)
+        ;
+
+        
+    
+    
+            marker_e6a28ed07bbdc7f3a235c8ab5b32204a.bindTooltip(
+                `<div>
+                     Western Islands
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1e07ac791e7d3d9159ff4adb963808a2 = L.marker(
+                [1.405, 103.689],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_85e56309305a2e6be6ea6b1f26b0a64f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50e5e5dc164a09f8e6ac9dfa297d3bf7 = $(`<div id="html_50e5e5dc164a09f8e6ac9dfa297d3bf7" style="width: 100.0%; height: 100.0%;">Western Water Catchment: Partly Cloudy (Night)</div>`)[0];
+                popup_85e56309305a2e6be6ea6b1f26b0a64f.setContent(html_50e5e5dc164a09f8e6ac9dfa297d3bf7);
+            
+        
+
+        marker_1e07ac791e7d3d9159ff4adb963808a2.bindPopup(popup_85e56309305a2e6be6ea6b1f26b0a64f)
+        ;
+
+        
+    
+    
+            marker_1e07ac791e7d3d9159ff4adb963808a2.bindTooltip(
+                `<div>
+                     Western Water Catchment
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f47ab40ba8b126321d817952ebebb8d9 = L.marker(
+                [1.432, 103.786528],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_d217306d62ffc1a15f5ba6d81f46a110 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ace15f27f3cb37dd9dd90e63cfe9ba00 = $(`<div id="html_ace15f27f3cb37dd9dd90e63cfe9ba00" style="width: 100.0%; height: 100.0%;">Woodlands: Partly Cloudy (Night)</div>`)[0];
+                popup_d217306d62ffc1a15f5ba6d81f46a110.setContent(html_ace15f27f3cb37dd9dd90e63cfe9ba00);
+            
+        
+
+        marker_f47ab40ba8b126321d817952ebebb8d9.bindPopup(popup_d217306d62ffc1a15f5ba6d81f46a110)
+        ;
+
+        
+    
+    
+            marker_f47ab40ba8b126321d817952ebebb8d9.bindTooltip(
+                `<div>
+                     Woodlands
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_87099c5fd4bacb7bc3fbe0d4f5838231 = L.marker(
+                [1.418, 103.839],
+                {
+}
+            ).addTo(map_995ed195b13024a19b1c6a138839e343);
+        
+    
+        var popup_cd3d0fbfe7a77e8df62e52aaffae6312 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1895f4710bfd9dfd5e622f80d114765e = $(`<div id="html_1895f4710bfd9dfd5e622f80d114765e" style="width: 100.0%; height: 100.0%;">Yishun: Partly Cloudy (Night)</div>`)[0];
+                popup_cd3d0fbfe7a77e8df62e52aaffae6312.setContent(html_1895f4710bfd9dfd5e622f80d114765e);
+            
+        
+
+        marker_87099c5fd4bacb7bc3fbe0d4f5838231.bindPopup(popup_cd3d0fbfe7a77e8df62e52aaffae6312)
+        ;
+
+        
+    
+    
+            marker_87099c5fd4bacb7bc3fbe0d4f5838231.bindTooltip(
+                `<div>
+                     Yishun
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

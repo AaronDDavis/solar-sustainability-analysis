@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_dd804f26230dd525a13f642f8af9bf79 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_dd804f26230dd525a13f642f8af9bf79" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_dd804f26230dd525a13f642f8af9bf79 = L.map(
+                "map_dd804f26230dd525a13f642f8af9bf79",
+                {
+                    center: [1.352, 103.8198],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5b720344fb3d49c90d21859d997d45a0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5b720344fb3d49c90d21859d997d45a0.addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+            var marker_abafcd1b1944f56f7fc4cd35b5879944 = L.marker(
+                [1.4, 104.0],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_e5720b024c08cce07f9d2104b498738a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8486aea0b50b111f41ab33f8426f6cb5 = $(`<div id="html_8486aea0b50b111f41ab33f8426f6cb5" style="width: 100.0%; height: 100.0%;">Changi Meteorological Station</div>`)[0];
+                popup_e5720b024c08cce07f9d2104b498738a.setContent(html_8486aea0b50b111f41ab33f8426f6cb5);
+            
+        
+
+        marker_abafcd1b1944f56f7fc4cd35b5879944.bindPopup(popup_e5720b024c08cce07f9d2104b498738a)
+        ;
+
+        
+    
+    
+            var marker_f85b987ece6b9f6f3680c92f3f891ead = L.marker(
+                [1.340583, 103.888138],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_fed92d0d56cb9e932a52dcc6a5931973 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6aa89bdb22f24f3dcb70ea530b3ea17 = $(`<div id="html_b6aa89bdb22f24f3dcb70ea530b3ea17" style="width: 100.0%; height: 100.0%;">Kim Chuan Road</div>`)[0];
+                popup_fed92d0d56cb9e932a52dcc6a5931973.setContent(html_b6aa89bdb22f24f3dcb70ea530b3ea17);
+            
+        
+
+        marker_f85b987ece6b9f6f3680c92f3f891ead.bindPopup(popup_fed92d0d56cb9e932a52dcc6a5931973)
+        ;
+
+        
+    
+    
+            var marker_39e6c0829d5cd7d1ea48c71352e1ffc7 = L.marker(
+                [1.34563, 103.680669],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_acad7a275f655a65bcaf6dd1521bfbe3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3949d0c28cd199fa1ced40b7df481ad = $(`<div id="html_a3949d0c28cd199fa1ced40b7df481ad" style="width: 100.0%; height: 100.0%;">Nanyang Avenue</div>`)[0];
+                popup_acad7a275f655a65bcaf6dd1521bfbe3.setContent(html_a3949d0c28cd199fa1ced40b7df481ad);
+            
+        
+
+        marker_39e6c0829d5cd7d1ea48c71352e1ffc7.bindPopup(popup_acad7a275f655a65bcaf6dd1521bfbe3)
+        ;
+
+        
+    
+    
+            var marker_0fbed178d911c32ce72464a22a87f51d = L.marker(
+                [1.3318, 103.7762],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_d16075f5600a417cf2a5a47dbbda7725 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8590697380d0cb399b18cddd88034b9b = $(`<div id="html_8590697380d0cb399b18cddd88034b9b" style="width: 100.0%; height: 100.0%;">Clementi Road</div>`)[0];
+                popup_d16075f5600a417cf2a5a47dbbda7725.setContent(html_8590697380d0cb399b18cddd88034b9b);
+            
+        
+
+        marker_0fbed178d911c32ce72464a22a87f51d.bindPopup(popup_d16075f5600a417cf2a5a47dbbda7725)
+        ;
+
+        
+    
+    
+            var marker_f2fa772bc980623cfed998898786a39c = L.marker(
+                [1.250429, 103.827494],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_02b407fcd8819b1d7d2ad54b8a1ee9d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf10b5faf9c93446f413f874bbe8624a = $(`<div id="html_cf10b5faf9c93446f413f874bbe8624a" style="width: 100.0%; height: 100.0%;">Artillery Avenue (Sentosa)</div>`)[0];
+                popup_02b407fcd8819b1d7d2ad54b8a1ee9d9.setContent(html_cf10b5faf9c93446f413f874bbe8624a);
+            
+        
+
+        marker_f2fa772bc980623cfed998898786a39c.bindPopup(popup_02b407fcd8819b1d7d2ad54b8a1ee9d9)
+        ;
+
+        
+    
+    
+            var marker_f3c9a26e930efebb2558773483629073 = L.marker(
+                [1.190201, 103.765725],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_57443c90f1efa1f7b9fdb637bb53069b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e483e741188a981e484eb6f96176585c = $(`<div id="html_e483e741188a981e484eb6f96176585c" style="width: 100.0%; height: 100.0%;">Semakau Island</div>`)[0];
+                popup_57443c90f1efa1f7b9fdb637bb53069b.setContent(html_e483e741188a981e484eb6f96176585c);
+            
+        
+
+        marker_f3c9a26e930efebb2558773483629073.bindPopup(popup_57443c90f1efa1f7b9fdb637bb53069b)
+        ;
+
+        
+    
+    
+            var marker_b471252a2e00be8ee334e4114642b83e = L.marker(
+                [1.4439, 103.7854],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_fa956d72c3b4e846028d518f3960c58a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9f22eaa212b25e338f01b9b926f1b0b = $(`<div id="html_d9f22eaa212b25e338f01b9b926f1b0b" style="width: 100.0%; height: 100.0%;">Woodlands Avenue 9</div>`)[0];
+                popup_fa956d72c3b4e846028d518f3960c58a.setContent(html_d9f22eaa212b25e338f01b9b926f1b0b);
+            
+        
+
+        marker_b471252a2e00be8ee334e4114642b83e.bindPopup(popup_fa956d72c3b4e846028d518f3960c58a)
+        ;
+
+        
+    
+    
+            var marker_2b8a9c7a287409f872bb051272ceeb7a = L.marker(
+                [1.4168, 103.9673],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_afbeeef5879f0ed2535389ff26234b33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad5ab0485eac08c74278f1cf4b9e9c21 = $(`<div id="html_ad5ab0485eac08c74278f1cf4b9e9c21" style="width: 100.0%; height: 100.0%;">Jalan Noordin (Pulau Ubin)</div>`)[0];
+                popup_afbeeef5879f0ed2535389ff26234b33.setContent(html_ad5ab0485eac08c74278f1cf4b9e9c21);
+            
+        
+
+        marker_2b8a9c7a287409f872bb051272ceeb7a.bindPopup(popup_afbeeef5879f0ed2535389ff26234b33)
+        ;
+
+        
+    
+    
+            var marker_6a1a440a5063eea7f4594fb1c024157b = L.marker(
+                [1.31332, 103.96198],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_06323d19006e1a31f947dbaf68314bf8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e327c1a7992b54812162605d4c1ebb9d = $(`<div id="html_e327c1a7992b54812162605d4c1ebb9d" style="width: 100.0%; height: 100.0%;">East Coast Park</div>`)[0];
+                popup_06323d19006e1a31f947dbaf68314bf8.setContent(html_e327c1a7992b54812162605d4c1ebb9d);
+            
+        
+
+        marker_6a1a440a5063eea7f4594fb1c024157b.bindPopup(popup_06323d19006e1a31f947dbaf68314bf8)
+        ;
+
+        
+    
+    
+            var marker_da329257b6866c9f370b710a2baf8519 = L.marker(
+                [1.37927, 103.85002],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_9db279369192db8ba4ebc17adbcbe523 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5f242e92d263750d5625ba50a58a6a1 = $(`<div id="html_d5f242e92d263750d5625ba50a58a6a1" style="width: 100.0%; height: 100.0%;">Ang Mo Kio Avenue 5</div>`)[0];
+                popup_9db279369192db8ba4ebc17adbcbe523.setContent(html_d5f242e92d263750d5625ba50a58a6a1);
+            
+        
+
+        marker_da329257b6866c9f370b710a2baf8519.bindPopup(popup_9db279369192db8ba4ebc17adbcbe523)
+        ;
+
+        
+    
+    
+            var marker_b74585e23da3da2c8958f63bb4dff198 = L.marker(
+                [1.310596, 103.836438],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_fb205f2954755f7268d8c1b13c3d44c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b6aca82a8189db08d191a14263e7ac0 = $(`<div id="html_9b6aca82a8189db08d191a14263e7ac0" style="width: 100.0%; height: 100.0%;">Scotts Road</div>`)[0];
+                popup_fb205f2954755f7268d8c1b13c3d44c0.setContent(html_9b6aca82a8189db08d191a14263e7ac0);
+            
+        
+
+        marker_b74585e23da3da2c8958f63bb4dff198.bindPopup(popup_fb205f2954755f7268d8c1b13c3d44c0)
+        ;
+
+        
+    
+    
+            var marker_20d859d9121c21139f3b372cedc4b789 = L.marker(
+                [1.293893, 103.618442],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_26958e4c80240a0e0f5adfc62d6b9dfa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08b78a7aa774a6db78725bd877ac2046 = $(`<div id="html_08b78a7aa774a6db78725bd877ac2046" style="width: 100.0%; height: 100.0%;">Tuas South Avenue 3</div>`)[0];
+                popup_26958e4c80240a0e0f5adfc62d6b9dfa.setContent(html_08b78a7aa774a6db78725bd877ac2046);
+            
+        
+
+        marker_20d859d9121c21139f3b372cedc4b789.bindPopup(popup_26958e4c80240a0e0f5adfc62d6b9dfa)
+        ;
+
+        
+    
+    
+            var marker_d80c7354a5ea9c2fc6a53810eb9005a1 = L.marker(
+                [1.282393, 103.754713],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_53689f2e77a799a1afc51dfd119aa05f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b26034f95f7022a1d49c17e51e1b07f6 = $(`<div id="html_b26034f95f7022a1d49c17e51e1b07f6" style="width: 100.0%; height: 100.0%;">Pasir Panjang Terminal</div>`)[0];
+                popup_53689f2e77a799a1afc51dfd119aa05f.setContent(html_b26034f95f7022a1d49c17e51e1b07f6);
+            
+        
+
+        marker_d80c7354a5ea9c2fc6a53810eb9005a1.bindPopup(popup_53689f2e77a799a1afc51dfd119aa05f)
+        ;
+
+        
+    
+    
+            var marker_f6cb2b5ea0ef6324782c2fa6e944d0c5 = L.marker(
+                [1.254152, 103.674222],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_29c86fda35c75c0d02c30d01320189cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e30fd5d630d100100b6006b473c4bd1 = $(`<div id="html_4e30fd5d630d100100b6006b473c4bd1" style="width: 100.0%; height: 100.0%;">Banyan Road (Jurong Island)</div>`)[0];
+                popup_29c86fda35c75c0d02c30d01320189cd.setContent(html_4e30fd5d630d100100b6006b473c4bd1);
+            
+        
+
+        marker_f6cb2b5ea0ef6324782c2fa6e944d0c5.bindPopup(popup_29c86fda35c75c0d02c30d01320189cd)
+        ;
+
+        
+    
+    
+            var marker_42a5b9a3315927279af938010bb840f3 = L.marker(
+                [1.373686, 103.721772],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_9c2d592945617cbb8de2c327a70c2c8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a25e15db6ec12ed85a2e841176f2076 = $(`<div id="html_7a25e15db6ec12ed85a2e841176f2076" style="width: 100.0%; height: 100.0%;">Old Choa Chu Kang Road</div>`)[0];
+                popup_9c2d592945617cbb8de2c327a70c2c8f.setContent(html_7a25e15db6ec12ed85a2e841176f2076);
+            
+        
+
+        marker_42a5b9a3315927279af938010bb840f3.bindPopup(popup_9c2d592945617cbb8de2c327a70c2c8f)
+        ;
+
+        
+    
+    
+            var marker_c66188f78d71b578b47d933e659607c6 = L.marker(
+                [1.356995, 103.903962],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_11a9c774e00ff72208a49cadc9a35070 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f74451ecdb1d7e86160a9a88c5935043 = $(`<div id="html_f74451ecdb1d7e86160a9a88c5935043" style="width: 100.0%; height: 100.0%;">Paya Lebar Meteorological Station</div>`)[0];
+                popup_11a9c774e00ff72208a49cadc9a35070.setContent(html_f74451ecdb1d7e86160a9a88c5935043);
+            
+        
+
+        marker_c66188f78d71b578b47d933e659607c6.bindPopup(popup_11a9c774e00ff72208a49cadc9a35070)
+        ;
+
+        
+    
+    
+            var marker_b7bd4ff2081b479f39d8472e51623fab = L.marker(
+                [1.3858, 103.7119],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_d07f7ffb23e47ba3e6db822bc4f23271 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ecea9323ad953a397c28aa8c69c47cc = $(`<div id="html_9ecea9323ad953a397c28aa8c69c47cc" style="width: 100.0%; height: 100.0%;">Tengah Meteorological Station</div>`)[0];
+                popup_d07f7ffb23e47ba3e6db822bc4f23271.setContent(html_9ecea9323ad953a397c28aa8c69c47cc);
+            
+        
+
+        marker_b7bd4ff2081b479f39d8472e51623fab.bindPopup(popup_d07f7ffb23e47ba3e6db822bc4f23271)
+        ;
+
+        
+    
+    
+            var marker_6bfc7192f4ccb4458b2f7c286ffa0303 = L.marker(
+                [1.424748, 103.820152],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_dd804f26230dd525a13f642f8af9bf79);
+        
+    
+        var popup_5fc33be0a7e4b5c3aa096d645c027303 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13569d341e3d224b56882e023717677b = $(`<div id="html_13569d341e3d224b56882e023717677b" style="width: 100.0%; height: 100.0%;">Sembawang Meteorological Station</div>`)[0];
+                popup_5fc33be0a7e4b5c3aa096d645c027303.setContent(html_13569d341e3d224b56882e023717677b);
+            
+        
+
+        marker_6bfc7192f4ccb4458b2f7c286ffa0303.bindPopup(popup_5fc33be0a7e4b5c3aa096d645c027303)
+        ;
+
+        
+    
+</script>
+</html>

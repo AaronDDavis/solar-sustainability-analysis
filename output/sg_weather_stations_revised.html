@@ -1,0 +1,3405 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_779732e80509069188b0e39860b9da40 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_779732e80509069188b0e39860b9da40" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_779732e80509069188b0e39860b9da40 = L.map(
+                "map_779732e80509069188b0e39860b9da40",
+                {
+                    center: [1.352, 103.8198],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8136dcc6cc0a913f97214af4a9ca246a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8136dcc6cc0a913f97214af4a9ca246a.addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+            var marker_2485dc352d1773b910847ea1c1c2539d = L.marker(
+                [1.341782, 103.833873],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_7eac46bbf4df2c1be3b430e34aeafcc7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee5c73614e31eb215750a1dc73e3f2ef = $(`<div id="html_ee5c73614e31eb215750a1dc73e3f2ef" style="width: 100.0%; height: 100.0%;">Macritchie Reservoir</div>`)[0];
+                popup_7eac46bbf4df2c1be3b430e34aeafcc7.setContent(html_ee5c73614e31eb215750a1dc73e3f2ef);
+            
+        
+
+        marker_2485dc352d1773b910847ea1c1c2539d.bindPopup(popup_7eac46bbf4df2c1be3b430e34aeafcc7)
+        ;
+
+        
+    
+    
+            var marker_5ded8ec3260d02472492391324a6234b = L.marker(
+                [1.370034, 103.827037],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_0a5528cf6994ffc594168bb4e17a27ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e784a8aefb133cd2752a8993dcf1049 = $(`<div id="html_0e784a8aefb133cd2752a8993dcf1049" style="width: 100.0%; height: 100.0%;">Lower Peirce Reservoir</div>`)[0];
+                popup_0a5528cf6994ffc594168bb4e17a27ec.setContent(html_0e784a8aefb133cd2752a8993dcf1049);
+            
+        
+
+        marker_5ded8ec3260d02472492391324a6234b.bindPopup(popup_0a5528cf6994ffc594168bb4e17a27ec)
+        ;
+
+        
+    
+    
+            var marker_ca6cf3b266ea78850ceebbc92be59cb9 = L.marker(
+                [1.3745, 103.6938],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e0bd19c1fa375f62a211ae19bb247dbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cbbbe7652fb2b3dcfcebad790694cb2 = $(`<div id="html_6cbbbe7652fb2b3dcfcebad790694cb2" style="width: 100.0%; height: 100.0%;">Jalan Bahar</div>`)[0];
+                popup_e0bd19c1fa375f62a211ae19bb247dbc.setContent(html_6cbbbe7652fb2b3dcfcebad790694cb2);
+            
+        
+
+        marker_ca6cf3b266ea78850ceebbc92be59cb9.bindPopup(popup_e0bd19c1fa375f62a211ae19bb247dbc)
+        ;
+
+        
+    
+    
+            var marker_9f9c0eee64cd3967aff4f5bd8bb87dca = L.marker(
+                [1.4, 104.0],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_8cde5500f15637bf9d5ae0e699ef64da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a429399692526cc03213b2c0f5ab27a7 = $(`<div id="html_a429399692526cc03213b2c0f5ab27a7" style="width: 100.0%; height: 100.0%;">Changi Meteorological Station</div>`)[0];
+                popup_8cde5500f15637bf9d5ae0e699ef64da.setContent(html_a429399692526cc03213b2c0f5ab27a7);
+            
+        
+
+        marker_9f9c0eee64cd3967aff4f5bd8bb87dca.bindPopup(popup_8cde5500f15637bf9d5ae0e699ef64da)
+        ;
+
+        
+    
+    
+            var marker_f7d4fb2a4b4e117be25b7bd2543ddc3e = L.marker(
+                [1.3865, 103.9413],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_99bbe6b23ae7c7164ee98e37ecc505e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd10df1d61661cdc2b62fc8ec90bb5f7 = $(`<div id="html_dd10df1d61661cdc2b62fc8ec90bb5f7" style="width: 100.0%; height: 100.0%;">Pasir Ris Road</div>`)[0];
+                popup_99bbe6b23ae7c7164ee98e37ecc505e3.setContent(html_dd10df1d61661cdc2b62fc8ec90bb5f7);
+            
+        
+
+        marker_f7d4fb2a4b4e117be25b7bd2543ddc3e.bindPopup(popup_99bbe6b23ae7c7164ee98e37ecc505e3)
+        ;
+
+        
+    
+    
+            var marker_d34a78ae59a20bb5549fd55684e75085 = L.marker(
+                [1.3, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_0411b63f76b50f3200077b92c8a18f02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46baa89d592c0eeec48a63952c5eff97 = $(`<div id="html_46baa89d592c0eeec48a63952c5eff97" style="width: 100.0%; height: 100.0%;">Kampong Bahru Road</div>`)[0];
+                popup_0411b63f76b50f3200077b92c8a18f02.setContent(html_46baa89d592c0eeec48a63952c5eff97);
+            
+        
+
+        marker_d34a78ae59a20bb5549fd55684e75085.bindPopup(popup_0411b63f76b50f3200077b92c8a18f02)
+        ;
+
+        
+    
+    
+            var marker_6cf9b9fb03ce66006b8e43638d090ce0 = L.marker(
+                [1.3082, 103.71],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_26a3afa86212d1e42df75f8c37548366 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9ec4ff7f2ba4465321c3d577e00ee4f = $(`<div id="html_b9ec4ff7f2ba4465321c3d577e00ee4f" style="width: 100.0%; height: 100.0%;">Jurong Pier Road</div>`)[0];
+                popup_26a3afa86212d1e42df75f8c37548366.setContent(html_b9ec4ff7f2ba4465321c3d577e00ee4f);
+            
+        
+
+        marker_6cf9b9fb03ce66006b8e43638d090ce0.bindPopup(popup_26a3afa86212d1e42df75f8c37548366)
+        ;
+
+        
+    
+    
+            var marker_93fd76d36444d988d7135ec3d469f26f = L.marker(
+                [1.3, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_bdc26ebb5dbd469ad3f643097d62adad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75b15cf03d9c82096b1ce95692a5e453 = $(`<div id="html_75b15cf03d9c82096b1ce95692a5e453" style="width: 100.0%; height: 100.0%;">Old Toh Tuck Road</div>`)[0];
+                popup_bdc26ebb5dbd469ad3f643097d62adad.setContent(html_75b15cf03d9c82096b1ce95692a5e453);
+            
+        
+
+        marker_93fd76d36444d988d7135ec3d469f26f.bindPopup(popup_bdc26ebb5dbd469ad3f643097d62adad)
+        ;
+
+        
+    
+    
+            var marker_f4fd03bdbe591fcb194780f14e21ac81 = L.marker(
+                [1.3, 103.9],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_6387dded6ac1e0320036d6c264cbde06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf1f4da78cfed5fda8b20ad363cc29c8 = $(`<div id="html_bf1f4da78cfed5fda8b20ad363cc29c8" style="width: 100.0%; height: 100.0%;">Upper Serangoon Road</div>`)[0];
+                popup_6387dded6ac1e0320036d6c264cbde06.setContent(html_bf1f4da78cfed5fda8b20ad363cc29c8);
+            
+        
+
+        marker_f4fd03bdbe591fcb194780f14e21ac81.bindPopup(popup_6387dded6ac1e0320036d6c264cbde06)
+        ;
+
+        
+    
+    
+            var marker_9394692d108399c4066995f6510231ee = L.marker(
+                [1.3, 103.7],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_0d36eced6c4b8b3e71443c8e765e36d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f4ac07b1e032ece656106aa06f9dec1 = $(`<div id="html_8f4ac07b1e032ece656106aa06f9dec1" style="width: 100.0%; height: 100.0%;">Jalan Ahmad Ibrahim</div>`)[0];
+                popup_0d36eced6c4b8b3e71443c8e765e36d0.setContent(html_8f4ac07b1e032ece656106aa06f9dec1);
+            
+        
+
+        marker_9394692d108399c4066995f6510231ee.bindPopup(popup_0d36eced6c4b8b3e71443c8e765e36d0)
+        ;
+
+        
+    
+    
+            var marker_619b4460a4559d4ae9345956110b732d = L.marker(
+                [1.4, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_ed7d2d2e1727d4968dbb8c3bb6621d12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8055ef7a3359a8a3fde8faa25c5bf030 = $(`<div id="html_8055ef7a3359a8a3fde8faa25c5bf030" style="width: 100.0%; height: 100.0%;">Mandai Lake Road</div>`)[0];
+                popup_ed7d2d2e1727d4968dbb8c3bb6621d12.setContent(html_8055ef7a3359a8a3fde8faa25c5bf030);
+            
+        
+
+        marker_619b4460a4559d4ae9345956110b732d.bindPopup(popup_ed7d2d2e1727d4968dbb8c3bb6621d12)
+        ;
+
+        
+    
+    
+            var marker_b62159564605f23b265cbad5d9ee0d3f = L.marker(
+                [1.340583, 103.888138],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2b642f321e1c7d29745a8a4da553d8e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6f679d15d7ad006f5321907510ca185 = $(`<div id="html_a6f679d15d7ad006f5321907510ca185" style="width: 100.0%; height: 100.0%;">Kim Chuan Road</div>`)[0];
+                popup_2b642f321e1c7d29745a8a4da553d8e0.setContent(html_a6f679d15d7ad006f5321907510ca185);
+            
+        
+
+        marker_b62159564605f23b265cbad5d9ee0d3f.bindPopup(popup_2b642f321e1c7d29745a8a4da553d8e0)
+        ;
+
+        
+    
+    
+            var marker_3725c5b8bd12551a2b364b3dca75c4b2 = L.marker(
+                [1.34563, 103.680669],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_dad14f09734b69fef67e11d6a1479df5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d79a2896034456999050facc88561b0 = $(`<div id="html_3d79a2896034456999050facc88561b0" style="width: 100.0%; height: 100.0%;">Nanyang Avenue</div>`)[0];
+                popup_dad14f09734b69fef67e11d6a1479df5.setContent(html_3d79a2896034456999050facc88561b0);
+            
+        
+
+        marker_3725c5b8bd12551a2b364b3dca75c4b2.bindPopup(popup_dad14f09734b69fef67e11d6a1479df5)
+        ;
+
+        
+    
+    
+            var marker_d79960f6b455d19590a2c927023755af = L.marker(
+                [1.34155, 103.81078],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_5728ca2ae4a01757d01a81d33a05baba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75ad29b7be92fa8090b5c7150bee4a06 = $(`<div id="html_75ad29b7be92fa8090b5c7150bee4a06" style="width: 100.0%; height: 100.0%;">Sime Road</div>`)[0];
+                popup_5728ca2ae4a01757d01a81d33a05baba.setContent(html_75ad29b7be92fa8090b5c7150bee4a06);
+            
+        
+
+        marker_d79960f6b455d19590a2c927023755af.bindPopup(popup_5728ca2ae4a01757d01a81d33a05baba)
+        ;
+
+        
+    
+    
+            var marker_60707b584e4c22aae2d7980e6be295fc = L.marker(
+                [1.3318, 103.7762],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2c081577fb62583ae129a5d9ca2a18c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a3c81d9a03ebbca677cba198a93b028 = $(`<div id="html_2a3c81d9a03ebbca677cba198a93b028" style="width: 100.0%; height: 100.0%;">Clementi Road</div>`)[0];
+                popup_2c081577fb62583ae129a5d9ca2a18c0.setContent(html_2a3c81d9a03ebbca677cba198a93b028);
+            
+        
+
+        marker_60707b584e4c22aae2d7980e6be295fc.bindPopup(popup_2c081577fb62583ae129a5d9ca2a18c0)
+        ;
+
+        
+    
+    
+            var marker_83465123865c05d7eca1430998825de7 = L.marker(
+                [1.3836, 103.886],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_45d5ee0f006734dc36b74d0297205f61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4dd8dacb4f65afc28a5c00b60fcafc8 = $(`<div id="html_e4dd8dacb4f65afc28a5c00b60fcafc8" style="width: 100.0%; height: 100.0%;">Buangkok Green</div>`)[0];
+                popup_45d5ee0f006734dc36b74d0297205f61.setContent(html_e4dd8dacb4f65afc28a5c00b60fcafc8);
+            
+        
+
+        marker_83465123865c05d7eca1430998825de7.bindPopup(popup_45d5ee0f006734dc36b74d0297205f61)
+        ;
+
+        
+    
+    
+            var marker_80470795e89193fee4a5143ce0259dc5 = L.marker(
+                [1.250429, 103.827494],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_14141f87a6cf6290f334702094edb7b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7295a70be7b2d60fcaad6dc5a1193787 = $(`<div id="html_7295a70be7b2d60fcaad6dc5a1193787" style="width: 100.0%; height: 100.0%;">Artillery Avenue (Sentosa)</div>`)[0];
+                popup_14141f87a6cf6290f334702094edb7b7.setContent(html_7295a70be7b2d60fcaad6dc5a1193787);
+            
+        
+
+        marker_80470795e89193fee4a5143ce0259dc5.bindPopup(popup_14141f87a6cf6290f334702094edb7b7)
+        ;
+
+        
+    
+    
+            var marker_a1efa93226aa8b3113b159d8ea23ccfd = L.marker(
+                [1.3, 103.9],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_7fbde52029680cd7ed83ee412b684a74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f2091239199b5101a9d8620bf48f054 = $(`<div id="html_6f2091239199b5101a9d8620bf48f054" style="width: 100.0%; height: 100.0%;">Chai Chee Street</div>`)[0];
+                popup_7fbde52029680cd7ed83ee412b684a74.setContent(html_6f2091239199b5101a9d8620bf48f054);
+            
+        
+
+        marker_a1efa93226aa8b3113b159d8ea23ccfd.bindPopup(popup_7fbde52029680cd7ed83ee412b684a74)
+        ;
+
+        
+    
+    
+            var marker_e3b659d90fba8e9b3c6e1b3db672be2d = L.marker(
+                [1.32747, 103.70417],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_b139525249339d85e467b6bb15862c45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9f28c518d08b30946bed916a21a11cf = $(`<div id="html_a9f28c518d08b30946bed916a21a11cf" style="width: 100.0%; height: 100.0%;">International Road</div>`)[0];
+                popup_b139525249339d85e467b6bb15862c45.setContent(html_a9f28c518d08b30946bed916a21a11cf);
+            
+        
+
+        marker_e3b659d90fba8e9b3c6e1b3db672be2d.bindPopup(popup_b139525249339d85e467b6bb15862c45)
+        ;
+
+        
+    
+    
+            var marker_20c3839f3a97f31afb85a09fff3c1a61 = L.marker(
+                [1.4, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_7018f6818432f540283849937ca22644 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85aa84d19071323661df0d105afa4ee2 = $(`<div id="html_85aa84d19071323661df0d105afa4ee2" style="width: 100.0%; height: 100.0%;">Bukit Panjang Road</div>`)[0];
+                popup_7018f6818432f540283849937ca22644.setContent(html_85aa84d19071323661df0d105afa4ee2);
+            
+        
+
+        marker_20c3839f3a97f31afb85a09fff3c1a61.bindPopup(popup_7018f6818432f540283849937ca22644)
+        ;
+
+        
+    
+    
+            var marker_41f4fa2158ab7d3db3d28ba293b72e8e = L.marker(
+                [1.43867, 103.73602],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_6ec4d7b75fa47bf56e2d1b575b6aa059 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee3c738ec1294640e792708b6fa60292 = $(`<div id="html_ee3c738ec1294640e792708b6fa60292" style="width: 100.0%; height: 100.0%;">Kranji Reservoir</div>`)[0];
+                popup_6ec4d7b75fa47bf56e2d1b575b6aa059.setContent(html_ee3c738ec1294640e792708b6fa60292);
+            
+        
+
+        marker_41f4fa2158ab7d3db3d28ba293b72e8e.bindPopup(popup_6ec4d7b75fa47bf56e2d1b575b6aa059)
+        ;
+
+        
+    
+    
+            var marker_be375444992c1cfb5d656408df1b5f0e = L.marker(
+                [1.4, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_4b175329b75ed0e44a1ecc8582fff8e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12f29054392ba71f4eac584c3b2ec1a2 = $(`<div id="html_12f29054392ba71f4eac584c3b2ec1a2" style="width: 100.0%; height: 100.0%;">Upper Peirce Reservoir</div>`)[0];
+                popup_4b175329b75ed0e44a1ecc8582fff8e6.setContent(html_12f29054392ba71f4eac584c3b2ec1a2);
+            
+        
+
+        marker_be375444992c1cfb5d656408df1b5f0e.bindPopup(popup_4b175329b75ed0e44a1ecc8582fff8e6)
+        ;
+
+        
+    
+    
+            var marker_2913afb95a77fe30ee1da6f98d6fe0f8 = L.marker(
+                [1.3, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_3de1be95f3b5ec27f3c56d69dd8dcb84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_658aca9be7fad096ce8d2268a8f440af = $(`<div id="html_658aca9be7fad096ce8d2268a8f440af" style="width: 100.0%; height: 100.0%;">Kent Ridge Road</div>`)[0];
+                popup_3de1be95f3b5ec27f3c56d69dd8dcb84.setContent(html_658aca9be7fad096ce8d2268a8f440af);
+            
+        
+
+        marker_2913afb95a77fe30ee1da6f98d6fe0f8.bindPopup(popup_3de1be95f3b5ec27f3c56d69dd8dcb84)
+        ;
+
+        
+    
+    
+            var marker_5408a5c58abd9827905b828ba53a591c = L.marker(
+                [1.3, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_5b0f13ac5826293d1c956613a59ec1db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_044b974f7fb9f57eddabf1248790fe1f = $(`<div id="html_044b974f7fb9f57eddabf1248790fe1f" style="width: 100.0%; height: 100.0%;">Prince Edward Road</div>`)[0];
+                popup_5b0f13ac5826293d1c956613a59ec1db.setContent(html_044b974f7fb9f57eddabf1248790fe1f);
+            
+        
+
+        marker_5408a5c58abd9827905b828ba53a591c.bindPopup(popup_5b0f13ac5826293d1c956613a59ec1db)
+        ;
+
+        
+    
+    
+            var marker_853839393fbc8f8d7c2e36e4000070d1 = L.marker(
+                [1.3, 103.8],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_50d0bf14fa9ad198e3ee0f3fe0247882 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92b640f87ef8b058a6acfd7d24e4a01c = $(`<div id="html_92b640f87ef8b058a6acfd7d24e4a01c" style="width: 100.0%; height: 100.0%;">Alexandra Road</div>`)[0];
+                popup_50d0bf14fa9ad198e3ee0f3fe0247882.setContent(html_92b640f87ef8b058a6acfd7d24e4a01c);
+            
+        
+
+        marker_853839393fbc8f8d7c2e36e4000070d1.bindPopup(popup_50d0bf14fa9ad198e3ee0f3fe0247882)
+        ;
+
+        
+    
+    
+            var marker_d0b5b8943a999beedaa1eaa21c19756d = L.marker(
+                [1.30703, 103.89067],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_ed893ade08b687bc7cd0968be9a820dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7533199a7b9399e73c2ffe052c51075e = $(`<div id="html_7533199a7b9399e73c2ffe052c51075e" style="width: 100.0%; height: 100.0%;">Poole Road</div>`)[0];
+                popup_ed893ade08b687bc7cd0968be9a820dc.setContent(html_7533199a7b9399e73c2ffe052c51075e);
+            
+        
+
+        marker_d0b5b8943a999beedaa1eaa21c19756d.bindPopup(popup_ed893ade08b687bc7cd0968be9a820dc)
+        ;
+
+        
+    
+    
+            var marker_fd4dd8ee74d59ea37cb91ea645e708a3 = L.marker(
+                [1.3003, 103.8372],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_16c1fe19b7fa7c7687ade570c65080fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76f27ba4b833242ca1643fcd7e2714a9 = $(`<div id="html_76f27ba4b833242ca1643fcd7e2714a9" style="width: 100.0%; height: 100.0%;">Somerset Road</div>`)[0];
+                popup_16c1fe19b7fa7c7687ade570c65080fb.setContent(html_76f27ba4b833242ca1643fcd7e2714a9);
+            
+        
+
+        marker_fd4dd8ee74d59ea37cb91ea645e708a3.bindPopup(popup_16c1fe19b7fa7c7687ade570c65080fb)
+        ;
+
+        
+    
+    
+            var marker_8c7bc5a7315d417b7d48113b7c434b0c = L.marker(
+                [1.4028, 103.9095],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_a66c80ea819ec1923fbf4d6057739ffe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fad61fcc102e6fafc590c2b486aae3d2 = $(`<div id="html_fad61fcc102e6fafc590c2b486aae3d2" style="width: 100.0%; height: 100.0%;">Punggol Central</div>`)[0];
+                popup_a66c80ea819ec1923fbf4d6057739ffe.setContent(html_fad61fcc102e6fafc590c2b486aae3d2);
+            
+        
+
+        marker_8c7bc5a7315d417b7d48113b7c434b0c.bindPopup(popup_a66c80ea819ec1923fbf4d6057739ffe)
+        ;
+
+        
+    
+    
+            var marker_e2431e21a19779d803d5d82cdbed3eaf = L.marker(
+                [1.3248, 103.6352],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_18bed2fca052a72722ba2179b3868ea4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e9330d9dbd4d5d35999fedddac78ff5 = $(`<div id="html_4e9330d9dbd4d5d35999fedddac78ff5" style="width: 100.0%; height: 100.0%;">Tuas West Road</div>`)[0];
+                popup_18bed2fca052a72722ba2179b3868ea4.setContent(html_4e9330d9dbd4d5d35999fedddac78ff5);
+            
+        
+
+        marker_e2431e21a19779d803d5d82cdbed3eaf.bindPopup(popup_18bed2fca052a72722ba2179b3868ea4)
+        ;
+
+        
+    
+    
+            var marker_fc068676ff4d22992ce4423f9c6cd9a7 = L.marker(
+                [1.34428, 103.94405],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_adc7b04937142daab2ee5d1d8fc66bd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a59e64be537589668e03277dc51a17a5 = $(`<div id="html_a59e64be537589668e03277dc51a17a5" style="width: 100.0%; height: 100.0%;">Tampines Avenue 5</div>`)[0];
+                popup_adc7b04937142daab2ee5d1d8fc66bd6.setContent(html_a59e64be537589668e03277dc51a17a5);
+            
+        
+
+        marker_fc068676ff4d22992ce4423f9c6cd9a7.bindPopup(popup_adc7b04937142daab2ee5d1d8fc66bd6)
+        ;
+
+        
+    
+    
+            var marker_f2f9a0d6add20feb60d6408d10248998 = L.marker(
+                [1.330322, 103.720443],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_4b24b4b6cedebec60d189b27eaf7dc88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c837502599a8a4cfa9731f6f6b60b77b = $(`<div id="html_c837502599a8a4cfa9731f6f6b60b77b" style="width: 100.0%; height: 100.0%;">Chia Ping Road</div>`)[0];
+                popup_4b24b4b6cedebec60d189b27eaf7dc88.setContent(html_c837502599a8a4cfa9731f6f6b60b77b);
+            
+        
+
+        marker_f2f9a0d6add20feb60d6408d10248998.bindPopup(popup_4b24b4b6cedebec60d189b27eaf7dc88)
+        ;
+
+        
+    
+    
+            var marker_06bf1a4e0e91665d3dbeaf3f39c4a88a = L.marker(
+                [1.3417, 103.8515],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_f519b47d425f9cf6a32a2cedb8eed06d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8278990f97a7826bfaf6ba133b117b6e = $(`<div id="html_8278990f97a7826bfaf6ba133b117b6e" style="width: 100.0%; height: 100.0%;">Toa Payoh North</div>`)[0];
+                popup_f519b47d425f9cf6a32a2cedb8eed06d.setContent(html_8278990f97a7826bfaf6ba133b117b6e);
+            
+        
+
+        marker_06bf1a4e0e91665d3dbeaf3f39c4a88a.bindPopup(popup_f519b47d425f9cf6a32a2cedb8eed06d)
+        ;
+
+        
+    
+    
+            var marker_afa45b53a20d3851d2ec62ab3fdbacbf = L.marker(
+                [1.3199, 103.6613],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_3961e0c75d22b1f975077e0f025b3fe6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c53ea82d706c7fa7890bc6965259fadc = $(`<div id="html_c53ea82d706c7fa7890bc6965259fadc" style="width: 100.0%; height: 100.0%;">Tuas Road</div>`)[0];
+                popup_3961e0c75d22b1f975077e0f025b3fe6.setContent(html_c53ea82d706c7fa7890bc6965259fadc);
+            
+        
+
+        marker_afa45b53a20d3851d2ec62ab3fdbacbf.bindPopup(popup_3961e0c75d22b1f975077e0f025b3fe6)
+        ;
+
+        
+    
+    
+            var marker_0f7b7da0f1a29efeafbd3310f17f33ad = L.marker(
+                [1.3191, 103.8193],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_f181b4459f59c74c9997a53006291056 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9c2ad05843e4ac581f67b0864d12825 = $(`<div id="html_f9c2ad05843e4ac581f67b0864d12825" style="width: 100.0%; height: 100.0%;">Bukit Timah Road</div>`)[0];
+                popup_f181b4459f59c74c9997a53006291056.setContent(html_f9c2ad05843e4ac581f67b0864d12825);
+            
+        
+
+        marker_0f7b7da0f1a29efeafbd3310f17f33ad.bindPopup(popup_f181b4459f59c74c9997a53006291056)
+        ;
+
+        
+    
+    
+            var marker_231262aa5a350d79509671774332b974 = L.marker(
+                [1.429896, 103.830673],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_06902a27ae4e46f985b0d0c12df787db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8486181134719bca3139a2f30df2baa8 = $(`<div id="html_8486181134719bca3139a2f30df2baa8" style="width: 100.0%; height: 100.0%;">Yishun Avenue 5</div>`)[0];
+                popup_06902a27ae4e46f985b0d0c12df787db.setContent(html_8486181134719bca3139a2f30df2baa8);
+            
+        
+
+        marker_231262aa5a350d79509671774332b974.bindPopup(popup_06902a27ae4e46f985b0d0c12df787db)
+        ;
+
+        
+    
+    
+            var marker_ce6a4050b453a1811cdce3866c18a896 = L.marker(
+                [1.28408, 103.78875],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_c567e870cdf2296d957bc56c0300e5cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eed39cfd355af55bf79e93e26f042f5d = $(`<div id="html_eed39cfd355af55bf79e93e26f042f5d" style="width: 100.0%; height: 100.0%;">South Buona Vista Road</div>`)[0];
+                popup_c567e870cdf2296d957bc56c0300e5cd.setContent(html_eed39cfd355af55bf79e93e26f042f5d);
+            
+        
+
+        marker_ce6a4050b453a1811cdce3866c18a896.bindPopup(popup_c567e870cdf2296d957bc56c0300e5cd)
+        ;
+
+        
+    
+    
+            var marker_cf81408195d879fb54db02f2e60d1a11 = L.marker(
+                [1.3679, 103.9489],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_71914106f1fb6cb4d97680b50cb0dac1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24884ef102bb07aa2b120308e8fbf99f = $(`<div id="html_24884ef102bb07aa2b120308e8fbf99f" style="width: 100.0%; height: 100.0%;">Pasir Ris Street 51</div>`)[0];
+                popup_71914106f1fb6cb4d97680b50cb0dac1.setContent(html_24884ef102bb07aa2b120308e8fbf99f);
+            
+        
+
+        marker_cf81408195d879fb54db02f2e60d1a11.bindPopup(popup_71914106f1fb6cb4d97680b50cb0dac1)
+        ;
+
+        
+    
+    
+            var marker_ab2c23c6dad06dae3647dc7d2e37edff = L.marker(
+                [1.3505, 103.7134],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_c43ba26e7073113b9d1e7164592184e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d6a719c58e4ffc5b94823dbdb8da573 = $(`<div id="html_8d6a719c58e4ffc5b94823dbdb8da573" style="width: 100.0%; height: 100.0%;">Corporation Road</div>`)[0];
+                popup_c43ba26e7073113b9d1e7164592184e7.setContent(html_8d6a719c58e4ffc5b94823dbdb8da573);
+            
+        
+
+        marker_ab2c23c6dad06dae3647dc7d2e37edff.bindPopup(popup_c43ba26e7073113b9d1e7164592184e7)
+        ;
+
+        
+    
+    
+            var marker_728cc4ad338c1518aee647e9e1f65d7f = L.marker(
+                [1.190201, 103.765725],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_493068205265ad6ab4ab36930bf733f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc7b344dac90e881ac5643a99e3b1013 = $(`<div id="html_dc7b344dac90e881ac5643a99e3b1013" style="width: 100.0%; height: 100.0%;">Semakau Island</div>`)[0];
+                popup_493068205265ad6ab4ab36930bf733f8.setContent(html_dc7b344dac90e881ac5643a99e3b1013);
+            
+        
+
+        marker_728cc4ad338c1518aee647e9e1f65d7f.bindPopup(popup_493068205265ad6ab4ab36930bf733f8)
+        ;
+
+        
+    
+    
+            var marker_1083a0d1465d3968742b9d7771c7ca3d = L.marker(
+                [1.4439, 103.7854],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_7fed3b7ed13b5c0b097518122a46ef6e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a47cfb4258f508aff8313632fd9b5e36 = $(`<div id="html_a47cfb4258f508aff8313632fd9b5e36" style="width: 100.0%; height: 100.0%;">Woodlands Avenue 9</div>`)[0];
+                popup_7fed3b7ed13b5c0b097518122a46ef6e.setContent(html_a47cfb4258f508aff8313632fd9b5e36);
+            
+        
+
+        marker_1083a0d1465d3968742b9d7771c7ca3d.bindPopup(popup_7fed3b7ed13b5c0b097518122a46ef6e)
+        ;
+
+        
+    
+    
+            var marker_ebd8180c0a68175f68029593b4f05343 = L.marker(
+                [1.45817, 103.79525],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_74b29463cd92e5690fc1845db78a31e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a884d2926bd0852718ed980db3e4f1e = $(`<div id="html_3a884d2926bd0852718ed980db3e4f1e" style="width: 100.0%; height: 100.0%;">Admiralty Road West</div>`)[0];
+                popup_74b29463cd92e5690fc1845db78a31e3.setContent(html_3a884d2926bd0852718ed980db3e4f1e);
+            
+        
+
+        marker_ebd8180c0a68175f68029593b4f05343.bindPopup(popup_74b29463cd92e5690fc1845db78a31e3)
+        ;
+
+        
+    
+    
+            var marker_a74a00d31762e1eb5157346fbc433dbd = L.marker(
+                [1.4168, 103.9673],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_581e6a643b577f771da548a83eb98198 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3be4c1efd6c6a25990c67be300e983ae = $(`<div id="html_3be4c1efd6c6a25990c67be300e983ae" style="width: 100.0%; height: 100.0%;">Jalan Noordin (Pulau Ubin)</div>`)[0];
+                popup_581e6a643b577f771da548a83eb98198.setContent(html_3be4c1efd6c6a25990c67be300e983ae);
+            
+        
+
+        marker_a74a00d31762e1eb5157346fbc433dbd.bindPopup(popup_581e6a643b577f771da548a83eb98198)
+        ;
+
+        
+    
+    
+            var marker_8d5e72197774e9044e5e4b85fcb59f08 = L.marker(
+                [1.31332, 103.96198],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2fc2d486ce724bfb78f684cf98e6fe69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e191e1376f8f389556b731d860e9a27 = $(`<div id="html_1e191e1376f8f389556b731d860e9a27" style="width: 100.0%; height: 100.0%;">East Coast Park</div>`)[0];
+                popup_2fc2d486ce724bfb78f684cf98e6fe69.setContent(html_1e191e1376f8f389556b731d860e9a27);
+            
+        
+
+        marker_8d5e72197774e9044e5e4b85fcb59f08.bindPopup(popup_2fc2d486ce724bfb78f684cf98e6fe69)
+        ;
+
+        
+    
+    
+            var marker_223d06ac9d4c39c96ab30b129e38a26a = L.marker(
+                [1.28016, 103.87074],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_1df8f26f7f69be791d52e009c3996603 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10448429ac81690b7eb2bc71c3e8f1a3 = $(`<div id="html_10448429ac81690b7eb2bc71c3e8f1a3" style="width: 100.0%; height: 100.0%;">Marina Barrage</div>`)[0];
+                popup_1df8f26f7f69be791d52e009c3996603.setContent(html_10448429ac81690b7eb2bc71c3e8f1a3);
+            
+        
+
+        marker_223d06ac9d4c39c96ab30b129e38a26a.bindPopup(popup_1df8f26f7f69be791d52e009c3996603)
+        ;
+
+        
+    
+    
+            var marker_57e8b3a3b5c1cc1899e129644cb2fc47 = L.marker(
+                [1.37927, 103.85002],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_1557a711bb66eac07d7f2dfd7a6cce6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_907a85bfd2d6d87fdbc82ad6d4c6a707 = $(`<div id="html_907a85bfd2d6d87fdbc82ad6d4c6a707" style="width: 100.0%; height: 100.0%;">Ang Mo Kio Avenue 5</div>`)[0];
+                popup_1557a711bb66eac07d7f2dfd7a6cce6b.setContent(html_907a85bfd2d6d87fdbc82ad6d4c6a707);
+            
+        
+
+        marker_57e8b3a3b5c1cc1899e129644cb2fc47.bindPopup(popup_1557a711bb66eac07d7f2dfd7a6cce6b)
+        ;
+
+        
+    
+    
+            var marker_aec40e146c27b602f3f72c71deca2117 = L.marker(
+                [1.369335, 103.869064],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_bc7bb6633d63f7482b94a14697d1f4e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57cc5187ac2ab2e1223cd04e1f218061 = $(`<div id="html_57cc5187ac2ab2e1223cd04e1f218061" style="width: 100.0%; height: 100.0%;">Serangoon North Avenue 1</div>`)[0];
+                popup_bc7bb6633d63f7482b94a14697d1f4e5.setContent(html_57cc5187ac2ab2e1223cd04e1f218061);
+            
+        
+
+        marker_aec40e146c27b602f3f72c71deca2117.bindPopup(popup_bc7bb6633d63f7482b94a14697d1f4e5)
+        ;
+
+        
+    
+    
+            var marker_aa359fc838bf3e0750f935e038596c87 = L.marker(
+                [1.310596, 103.836438],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_64cc1cf7fce5755de0590b31d18df890 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c53a5aa7c05bc9b638b20a4dcb1826e1 = $(`<div id="html_c53a5aa7c05bc9b638b20a4dcb1826e1" style="width: 100.0%; height: 100.0%;">Scotts Road</div>`)[0];
+                popup_64cc1cf7fce5755de0590b31d18df890.setContent(html_c53a5aa7c05bc9b638b20a4dcb1826e1);
+            
+        
+
+        marker_aa359fc838bf3e0750f935e038596c87.bindPopup(popup_64cc1cf7fce5755de0590b31d18df890)
+        ;
+
+        
+    
+    
+            var marker_50678d49cf54b3fa16b6efa7d6819661 = L.marker(
+                [1.4388, 103.7017],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_091f26fea8d9c89120c15db5be871c9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_963fa53785b2d08bcff55ffbcb913122 = $(`<div id="html_963fa53785b2d08bcff55ffbcb913122" style="width: 100.0%; height: 100.0%;">Lim Chu Kang Road</div>`)[0];
+                popup_091f26fea8d9c89120c15db5be871c9f.setContent(html_963fa53785b2d08bcff55ffbcb913122);
+            
+        
+
+        marker_50678d49cf54b3fa16b6efa7d6819661.bindPopup(popup_091f26fea8d9c89120c15db5be871c9f)
+        ;
+
+        
+    
+    
+            var marker_703bf894edba1128f82dbe4b4e054fb1 = L.marker(
+                [1.30648, 103.9104],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_d1e8c6388536d0dfc93efb1dd4182af3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80d63e7159ce08dbabfdf476a9a0eabd = $(`<div id="html_80d63e7159ce08dbabfdf476a9a0eabd" style="width: 100.0%; height: 100.0%;">Marine Parade Road</div>`)[0];
+                popup_d1e8c6388536d0dfc93efb1dd4182af3.setContent(html_80d63e7159ce08dbabfdf476a9a0eabd);
+            
+        
+
+        marker_703bf894edba1128f82dbe4b4e054fb1.bindPopup(popup_d1e8c6388536d0dfc93efb1dd4182af3)
+        ;
+
+        
+    
+    
+            var marker_90b641848269936c507cfec876982984 = L.marker(
+                [1.3821, 103.7381],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_972ab14f470629e67a14ebd47f18db7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd16dc68801282eba21b722f36639649 = $(`<div id="html_bd16dc68801282eba21b722f36639649" style="width: 100.0%; height: 100.0%;">Choa Chu Kang Avenue 4</div>`)[0];
+                popup_972ab14f470629e67a14ebd47f18db7c.setContent(html_bd16dc68801282eba21b722f36639649);
+            
+        
+
+        marker_90b641848269936c507cfec876982984.bindPopup(popup_972ab14f470629e67a14ebd47f18db7c)
+        ;
+
+        
+    
+    
+            var marker_f6fdad5e883747c4f033bccc26e06418 = L.marker(
+                [1.293893, 103.618442],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_f0d10a2fe04bb2768ff205fb6a1c49e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e06d52a138eface55229f7090a5ff92d = $(`<div id="html_e06d52a138eface55229f7090a5ff92d" style="width: 100.0%; height: 100.0%;">Tuas South Avenue 3</div>`)[0];
+                popup_f0d10a2fe04bb2768ff205fb6a1c49e3.setContent(html_e06d52a138eface55229f7090a5ff92d);
+            
+        
+
+        marker_f6fdad5e883747c4f033bccc26e06418.bindPopup(popup_f0d10a2fe04bb2768ff205fb6a1c49e3)
+        ;
+
+        
+    
+    
+            var marker_8f37c3e0ea8cd0c7c65582b377e081a1 = L.marker(
+                [1.282393, 103.754713],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_eac1f07da9651ae9e9d204b4a919ec04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_815b62df94545b8b6b5d238a8d477c4e = $(`<div id="html_815b62df94545b8b6b5d238a8d477c4e" style="width: 100.0%; height: 100.0%;">Pasir Panjang Terminal</div>`)[0];
+                popup_eac1f07da9651ae9e9d204b4a919ec04.setContent(html_815b62df94545b8b6b5d238a8d477c4e);
+            
+        
+
+        marker_8f37c3e0ea8cd0c7c65582b377e081a1.bindPopup(popup_eac1f07da9651ae9e9d204b4a919ec04)
+        ;
+
+        
+    
+    
+            var marker_31da33d982e845fac272937f4cd592a4 = L.marker(
+                [1.254152, 103.674222],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_9642c65028e82019fce51b9ca005f9a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2af37c27c015dc23eb53240180a267c6 = $(`<div id="html_2af37c27c015dc23eb53240180a267c6" style="width: 100.0%; height: 100.0%;">Banyan Road (Jurong Island)</div>`)[0];
+                popup_9642c65028e82019fce51b9ca005f9a8.setContent(html_2af37c27c015dc23eb53240180a267c6);
+            
+        
+
+        marker_31da33d982e845fac272937f4cd592a4.bindPopup(popup_9642c65028e82019fce51b9ca005f9a8)
+        ;
+
+        
+    
+    
+            var marker_f63071680ebf4563f5e344c447fc85a6 = L.marker(
+                [1.299587, 103.846127],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_67834d6fe993015d7ca0c2ee40bd5762 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e87adc30609cd1e87c1db06f4d1d2c90 = $(`<div id="html_e87adc30609cd1e87c1db06f4d1d2c90" style="width: 100.0%; height: 100.0%;">Handy Road</div>`)[0];
+                popup_67834d6fe993015d7ca0c2ee40bd5762.setContent(html_e87adc30609cd1e87c1db06f4d1d2c90);
+            
+        
+
+        marker_f63071680ebf4563f5e344c447fc85a6.bindPopup(popup_67834d6fe993015d7ca0c2ee40bd5762)
+        ;
+
+        
+    
+    
+            var marker_185dfc992d08db31617e9742c65e49a9 = L.marker(
+                [1.295023, 103.86212],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_987c72501c55d4be581b1fcfab36e679 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd04216c01dfceb6e20fac0b342948a0 = $(`<div id="html_dd04216c01dfceb6e20fac0b342948a0" style="width: 100.0%; height: 100.0%;">Nicoll Highway</div>`)[0];
+                popup_987c72501c55d4be581b1fcfab36e679.setContent(html_dd04216c01dfceb6e20fac0b342948a0);
+            
+        
+
+        marker_185dfc992d08db31617e9742c65e49a9.bindPopup(popup_987c72501c55d4be581b1fcfab36e679)
+        ;
+
+        
+    
+    
+            var marker_ab3fb3f02ddbb7720f53041b8af23d2e = L.marker(
+                [1.308092, 103.818301],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_1960fa16bff8c8b867a622d902b5798a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14f7657b3adf57e26a30d42d96290610 = $(`<div id="html_14f7657b3adf57e26a30d42d96290610" style="width: 100.0%; height: 100.0%;">Botanic Garden</div>`)[0];
+                popup_1960fa16bff8c8b867a622d902b5798a.setContent(html_14f7657b3adf57e26a30d42d96290610);
+            
+        
+
+        marker_ab3fb3f02ddbb7720f53041b8af23d2e.bindPopup(popup_1960fa16bff8c8b867a622d902b5798a)
+        ;
+
+        
+    
+    
+            var marker_0385f8fadf84295ae9012b792a4ece49 = L.marker(
+                [1.373686, 103.721772],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_8d015cbf800bd03cf1f526b9df0c95d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bb1bf0ea41a38eaf53a94668ffb3127 = $(`<div id="html_2bb1bf0ea41a38eaf53a94668ffb3127" style="width: 100.0%; height: 100.0%;">Old Choa Chu Kang Road</div>`)[0];
+                popup_8d015cbf800bd03cf1f526b9df0c95d4.setContent(html_2bb1bf0ea41a38eaf53a94668ffb3127);
+            
+        
+
+        marker_0385f8fadf84295ae9012b792a4ece49.bindPopup(popup_8d015cbf800bd03cf1f526b9df0c95d4)
+        ;
+
+        
+    
+    
+            var marker_2dac75b80b6d2be8c60a394cf45dbdfe = L.marker(
+                [1.41725, 103.82513],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_c65501c0489ff3828e30c98cc8332729 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b0ffa2b3e6b908f7ab027b9eeae43f1 = $(`<div id="html_0b0ffa2b3e6b908f7ab027b9eeae43f1" style="width: 100.0%; height: 100.0%;">Sembawang Road</div>`)[0];
+                popup_c65501c0489ff3828e30c98cc8332729.setContent(html_0b0ffa2b3e6b908f7ab027b9eeae43f1);
+            
+        
+
+        marker_2dac75b80b6d2be8c60a394cf45dbdfe.bindPopup(popup_c65501c0489ff3828e30c98cc8332729)
+        ;
+
+        
+    
+    
+            var marker_9e32463da3c3e0d560ab8831427e35a4 = L.marker(
+                [1.321376, 103.857663],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_ad15787b5e64427041ca2abce4e12a1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bf1009a31c4a81f7b30b6ce63819ea0 = $(`<div id="html_2bf1009a31c4a81f7b30b6ce63819ea0" style="width: 100.0%; height: 100.0%;">Towner Road</div>`)[0];
+                popup_ad15787b5e64427041ca2abce4e12a1b.setContent(html_2bf1009a31c4a81f7b30b6ce63819ea0);
+            
+        
+
+        marker_9e32463da3c3e0d560ab8831427e35a4.bindPopup(popup_ad15787b5e64427041ca2abce4e12a1b)
+        ;
+
+        
+    
+    
+            var marker_5c65c9c7f6ef41c8a3bb7271b31d7e0b = L.marker(
+                [1.356995, 103.903962],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_d309b3338bcb409df78cae7ba5e035da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40cc0c4865485e47576dd87b67bfd02e = $(`<div id="html_40cc0c4865485e47576dd87b67bfd02e" style="width: 100.0%; height: 100.0%;">Paya Lebar Meteorological Station</div>`)[0];
+                popup_d309b3338bcb409df78cae7ba5e035da.setContent(html_40cc0c4865485e47576dd87b67bfd02e);
+            
+        
+
+        marker_5c65c9c7f6ef41c8a3bb7271b31d7e0b.bindPopup(popup_d309b3338bcb409df78cae7ba5e035da)
+        ;
+
+        
+    
+    
+            var marker_b2cb82e5595ad7624806772bb00b7e05 = L.marker(
+                [1.3858, 103.7119],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_17923b294188798aec7d4b778fda642d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0012742181c8f249ac703c38602c73d = $(`<div id="html_f0012742181c8f249ac703c38602c73d" style="width: 100.0%; height: 100.0%;">Tengah Meteorological Station</div>`)[0];
+                popup_17923b294188798aec7d4b778fda642d.setContent(html_f0012742181c8f249ac703c38602c73d);
+            
+        
+
+        marker_b2cb82e5595ad7624806772bb00b7e05.bindPopup(popup_17923b294188798aec7d4b778fda642d)
+        ;
+
+        
+    
+    
+            var marker_3aa07666671db3dcc2d028a8ad8a7457 = L.marker(
+                [1.41284, 103.86922],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2b0d6af62cfa90d40ad456008e430eb2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7cd28bc6311e3575bdf654dd5006d9f = $(`<div id="html_a7cd28bc6311e3575bdf654dd5006d9f" style="width: 100.0%; height: 100.0%;">Seletar Meteorological Station</div>`)[0];
+                popup_2b0d6af62cfa90d40ad456008e430eb2.setContent(html_a7cd28bc6311e3575bdf654dd5006d9f);
+            
+        
+
+        marker_3aa07666671db3dcc2d028a8ad8a7457.bindPopup(popup_2b0d6af62cfa90d40ad456008e430eb2)
+        ;
+
+        
+    
+    
+            var marker_3af528ff42462a36f1f5f4cec2082fc8 = L.marker(
+                [1.424748, 103.820152],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_6a9017b9036bbb2bfc77292c21f6e9ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb306fd3e38698c9ebd66a440e65db36 = $(`<div id="html_bb306fd3e38698c9ebd66a440e65db36" style="width: 100.0%; height: 100.0%;">Sembawang Meteorological Station</div>`)[0];
+                popup_6a9017b9036bbb2bfc77292c21f6e9ca.setContent(html_bb306fd3e38698c9ebd66a440e65db36);
+            
+        
+
+        marker_3af528ff42462a36f1f5f4cec2082fc8.bindPopup(popup_6a9017b9036bbb2bfc77292c21f6e9ca)
+        ;
+
+        
+    
+    
+            var marker_3be7fa7592e16b51cd17004e18125e6a = L.marker(
+                [1.4172, 103.74855],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e5a51bece736951e09d64d3c5455113e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97ef566b509dd2fa2887f83e09596cbf = $(`<div id="html_97ef566b509dd2fa2887f83e09596cbf" style="width: 100.0%; height: 100.0%;">Sungei Kadut Street 3</div>`)[0];
+                popup_e5a51bece736951e09d64d3c5455113e.setContent(html_97ef566b509dd2fa2887f83e09596cbf);
+            
+        
+
+        marker_3be7fa7592e16b51cd17004e18125e6a.bindPopup(popup_e5a51bece736951e09d64d3c5455113e)
+        ;
+
+        
+    
+    
+            var marker_2ec9756057a1dcc13167bda3ae505d32 = L.marker(
+                [1.322941, 103.767337],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2542751107eff8e84a20a2800148d207 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81c66427307ee29a3569479df5436f2b = $(`<div id="html_81c66427307ee29a3569479df5436f2b" style="width: 100.0%; height: 100.0%;">Sunset Way</div>`)[0];
+                popup_2542751107eff8e84a20a2800148d207.setContent(html_81c66427307ee29a3569479df5436f2b);
+            
+        
+
+        marker_2ec9756057a1dcc13167bda3ae505d32.bindPopup(popup_2542751107eff8e84a20a2800148d207)
+        ;
+
+        
+    
+    
+            var marker_d007ae57ef3d6c54ca6dc3ff7a8e8932 = L.marker(
+                [1.292015, 103.770516],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_670aa36f57846b1896551e0e16b748a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e27d656cca242de66c2fb5e82652adb4 = $(`<div id="html_e27d656cca242de66c2fb5e82652adb4" style="width: 100.0%; height: 100.0%;">Pasir Panjang Road</div>`)[0];
+                popup_670aa36f57846b1896551e0e16b748a5.setContent(html_e27d656cca242de66c2fb5e82652adb4);
+            
+        
+
+        marker_d007ae57ef3d6c54ca6dc3ff7a8e8932.bindPopup(popup_670aa36f57846b1896551e0e16b748a5)
+        ;
+
+        
+    
+    
+            var marker_d11c763123e9040ed8ea408bc843df72 = L.marker(
+                [1.31363, 104.003165],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2d757e4c7c131b3c213127bec8fe9fc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f8cbe3a965d1a045b7af35f03de6d0f = $(`<div id="html_2f8cbe3a965d1a045b7af35f03de6d0f" style="width: 100.0%; height: 100.0%;">Changi East Close</div>`)[0];
+                popup_2d757e4c7c131b3c213127bec8fe9fc3.setContent(html_2f8cbe3a965d1a045b7af35f03de6d0f);
+            
+        
+
+        marker_d11c763123e9040ed8ea408bc843df72.bindPopup(popup_2d757e4c7c131b3c213127bec8fe9fc3)
+        ;
+
+        
+    
+    
+            var marker_25d7addd954f7ba2bb66c3674e72d717 = L.marker(
+                [1.421079, 103.845177],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_fe65de2a55ddad46eed904341362815d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28cdaff2da7de91f9647b4c53baf7530 = $(`<div id="html_28cdaff2da7de91f9647b4c53baf7530" style="width: 100.0%; height: 100.0%;">Yishun Ring Road</div>`)[0];
+                popup_fe65de2a55ddad46eed904341362815d.setContent(html_28cdaff2da7de91f9647b4c53baf7530);
+            
+        
+
+        marker_25d7addd954f7ba2bb66c3674e72d717.bindPopup(popup_fe65de2a55ddad46eed904341362815d)
+        ;
+
+        
+    
+    
+            var marker_40ab0f4e6e938cd6abd0d0ea9948d482 = L.marker(
+                [1.440034, 103.769036],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_ffbf5e82e163645bfc075f629682956d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9aa56bbe6255d494b9e7e4cd5cd137e1 = $(`<div id="html_9aa56bbe6255d494b9e7e4cd5cd137e1" style="width: 100.0%; height: 100.0%;">Woodlands Centre Road</div>`)[0];
+                popup_ffbf5e82e163645bfc075f629682956d.setContent(html_9aa56bbe6255d494b9e7e4cd5cd137e1);
+            
+        
+
+        marker_40ab0f4e6e938cd6abd0d0ea9948d482.bindPopup(popup_ffbf5e82e163645bfc075f629682956d)
+        ;
+
+        
+    
+    
+            var marker_ab3b23fd1279d2a653494c9225fc6318 = L.marker(
+                [1.429175, 103.757113],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_f33a332d2562ee606049e8fc69982f4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6904fe014cacef847fa331a268990023 = $(`<div id="html_6904fe014cacef847fa331a268990023" style="width: 100.0%; height: 100.0%;">Kranji Road</div>`)[0];
+                popup_f33a332d2562ee606049e8fc69982f4d.setContent(html_6904fe014cacef847fa331a268990023);
+            
+        
+
+        marker_ab3b23fd1279d2a653494c9225fc6318.bindPopup(popup_f33a332d2562ee606049e8fc69982f4d)
+        ;
+
+        
+    
+    
+            var marker_33770ae07cb481c20539f0fb29f010a4 = L.marker(
+                [1.324273, 103.809703],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_37be7adc089a7d8d4d932fadca4b9b48 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_63ab80ffa5e10c590aa76dd1ec2dea9d = $(`<div id="html_63ab80ffa5e10c590aa76dd1ec2dea9d" style="width: 100.0%; height: 100.0%;">Coronation Walk</div>`)[0];
+                popup_37be7adc089a7d8d4d932fadca4b9b48.setContent(html_63ab80ffa5e10c590aa76dd1ec2dea9d);
+            
+        
+
+        marker_33770ae07cb481c20539f0fb29f010a4.bindPopup(popup_37be7adc089a7d8d4d932fadca4b9b48)
+        ;
+
+        
+    
+    
+            var marker_8104ade3c49a6df17db9ec09f5ade81b = L.marker(
+                [1.299106, 103.882892],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_c5468d0771728208ccd969c2ba7a1685 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e765d22b670e86f621ed6b4075567d23 = $(`<div id="html_e765d22b670e86f621ed6b4075567d23" style="width: 100.0%; height: 100.0%;">Tanjong Rhu</div>`)[0];
+                popup_c5468d0771728208ccd969c2ba7a1685.setContent(html_e765d22b670e86f621ed6b4075567d23);
+            
+        
+
+        marker_8104ade3c49a6df17db9ec09f5ade81b.bindPopup(popup_c5468d0771728208ccd969c2ba7a1685)
+        ;
+
+        
+    
+    
+            var marker_4b7940bb7410a96c0c422c22dce68bd5 = L.marker(
+                [1.31813, 103.883031],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_f3640ebc584bf41210140dbcc095c9cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97d2973be32d5bffde86ac509d901a2b = $(`<div id="html_97d2973be32d5bffde86ac509d901a2b" style="width: 100.0%; height: 100.0%;">Geylang East Central</div>`)[0];
+                popup_f3640ebc584bf41210140dbcc095c9cf.setContent(html_97d2973be32d5bffde86ac509d901a2b);
+            
+        
+
+        marker_4b7940bb7410a96c0c422c22dce68bd5.bindPopup(popup_f3640ebc584bf41210140dbcc095c9cf)
+        ;
+
+        
+    
+    
+            var marker_b4e51bf146183474107421c0954e14ac = L.marker(
+                [1.360194, 103.853344],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e7243bd9393e00c4f73902b22da94fe7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2be21cd034ddb599c37ec1424f0ed08 = $(`<div id="html_f2be21cd034ddb599c37ec1424f0ed08" style="width: 100.0%; height: 100.0%;">Ang Mo Kio Avenue 10</div>`)[0];
+                popup_e7243bd9393e00c4f73902b22da94fe7.setContent(html_f2be21cd034ddb599c37ec1424f0ed08);
+            
+        
+
+        marker_b4e51bf146183474107421c0954e14ac.bindPopup(popup_e7243bd9393e00c4f73902b22da94fe7)
+        ;
+
+        
+    
+    
+            var marker_ba3e82bef784d7408786798c9535d513 = L.marker(
+                [1.350278, 103.855],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2dc2bddeaa4cbc6155f6a6db4d3e48c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fdda411c52bec316bbc54143cff278c = $(`<div id="html_6fdda411c52bec316bbc54143cff278c" style="width: 100.0%; height: 100.0%;">Bishan Street 13</div>`)[0];
+                popup_2dc2bddeaa4cbc6155f6a6db4d3e48c3.setContent(html_6fdda411c52bec316bbc54143cff278c);
+            
+        
+
+        marker_ba3e82bef784d7408786798c9535d513.bindPopup(popup_2dc2bddeaa4cbc6155f6a6db4d3e48c3)
+        ;
+
+        
+    
+    
+            var marker_34eb9c7ceacad90682f6f897c5beb0d4 = L.marker(
+                [1.364907, 103.750648],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_5031ce6f9d567c338e4d4b7b61e12f1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a49835c2313c36fc0235dc9f8785e560 = $(`<div id="html_a49835c2313c36fc0235dc9f8785e560" style="width: 100.0%; height: 100.0%;">Bukit Batok Street 34</div>`)[0];
+                popup_5031ce6f9d567c338e4d4b7b61e12f1b.setContent(html_a49835c2313c36fc0235dc9f8785e560);
+            
+        
+
+        marker_34eb9c7ceacad90682f6f897c5beb0d4.bindPopup(popup_5031ce6f9d567c338e4d4b7b61e12f1b)
+        ;
+
+        
+    
+    
+            var marker_68a747cddaeb29e79bbf8f6829903a5a = L.marker(
+                [1.379983, 103.876392],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_17165badf0252d2668b0fe9f99b2399b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd80356a844adea65ffcb39b9640e95a = $(`<div id="html_cd80356a844adea65ffcb39b9640e95a" style="width: 100.0%; height: 100.0%;">Yio Chu Kang Road</div>`)[0];
+                popup_17165badf0252d2668b0fe9f99b2399b.setContent(html_cd80356a844adea65ffcb39b9640e95a);
+            
+        
+
+        marker_68a747cddaeb29e79bbf8f6829903a5a.bindPopup(popup_17165badf0252d2668b0fe9f99b2399b)
+        ;
+
+        
+    
+    
+            var marker_53ce4da112b69e8bf821b7a67d23bc45 = L.marker(
+                [1.386665, 103.89797],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e075514c4cbeef2729637fd73261804e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b66c2d144e7952ed0ddf28fd56d0ddd = $(`<div id="html_9b66c2d144e7952ed0ddf28fd56d0ddd" style="width: 100.0%; height: 100.0%;">Compassvale Lane</div>`)[0];
+                popup_e075514c4cbeef2729637fd73261804e.setContent(html_9b66c2d144e7952ed0ddf28fd56d0ddd);
+            
+        
+
+        marker_53ce4da112b69e8bf821b7a67d23bc45.bindPopup(popup_e075514c4cbeef2729637fd73261804e)
+        ;
+
+        
+    
+    
+            var marker_d3ad0724b59c265372f3bb02b338f5e6 = L.marker(
+                [1.356909, 103.890875],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_93acd5f16e468dba758285c9136a42ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72765f9b7a9e617452955b21e6ca8d10 = $(`<div id="html_72765f9b7a9e617452955b21e6ca8d10" style="width: 100.0%; height: 100.0%;">Hougang Avenue 1</div>`)[0];
+                popup_93acd5f16e468dba758285c9136a42ae.setContent(html_72765f9b7a9e617452955b21e6ca8d10);
+            
+        
+
+        marker_d3ad0724b59c265372f3bb02b338f5e6.bindPopup(popup_93acd5f16e468dba758285c9136a42ae)
+        ;
+
+        
+    
+    
+            var marker_ee1ac63c122f901078cfef494d09f9aa = L.marker(
+                [1.289872, 103.823637],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_eca62e308eac22200215195c3671eaf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0cb27bfe64e60ad4066aba9fe2c0651 = $(`<div id="html_d0cb27bfe64e60ad4066aba9fe2c0651" style="width: 100.0%; height: 100.0%;">Henderson Road</div>`)[0];
+                popup_eca62e308eac22200215195c3671eaf4.setContent(html_d0cb27bfe64e60ad4066aba9fe2c0651);
+            
+        
+
+        marker_ee1ac63c122f901078cfef494d09f9aa.bindPopup(popup_eca62e308eac22200215195c3671eaf4)
+        ;
+
+        
+    
+    
+            var marker_208f06eda142ac79bc5a9f534e9192ed = L.marker(
+                [1.299843, 103.802646],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_42879cf520a101c24110748801a935c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4ff413a0e40afb67c473858dc089b34 = $(`<div id="html_b4ff413a0e40afb67c473858dc089b34" style="width: 100.0%; height: 100.0%;">Margaret Drive</div>`)[0];
+                popup_42879cf520a101c24110748801a935c6.setContent(html_b4ff413a0e40afb67c473858dc089b34);
+            
+        
+
+        marker_208f06eda142ac79bc5a9f534e9192ed.bindPopup(popup_42879cf520a101c24110748801a935c6)
+        ;
+
+        
+    
+    
+            var marker_6d1dfbf6ea72c3edde3c2d3d81e8544f = L.marker(
+                [1.343944, 103.983863],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_b518c374bc1368c3290c97ed24c4bdcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5aa2188fc71a5a4d7f8599f78ab3b7e8 = $(`<div id="html_5aa2188fc71a5a4d7f8599f78ab3b7e8" style="width: 100.0%; height: 100.0%;">Airport Boulevard</div>`)[0];
+                popup_b518c374bc1368c3290c97ed24c4bdcb.setContent(html_5aa2188fc71a5a4d7f8599f78ab3b7e8);
+            
+        
+
+        marker_6d1dfbf6ea72c3edde3c2d3d81e8544f.bindPopup(popup_b518c374bc1368c3290c97ed24c4bdcb)
+        ;
+
+        
+    
+    
+            var marker_5d15626e8b4f8c559d9ffa0bb6348448 = L.marker(
+                [1.274927, 103.803919],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_405ffdd22fc9d3bd1da568b9b969b433 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6acdea832fd631a9d9c9f92656ba310f = $(`<div id="html_6acdea832fd631a9d9c9f92656ba310f" style="width: 100.0%; height: 100.0%;">Malan Road</div>`)[0];
+                popup_405ffdd22fc9d3bd1da568b9b969b433.setContent(html_6acdea832fd631a9d9c9f92656ba310f);
+            
+        
+
+        marker_5d15626e8b4f8c559d9ffa0bb6348448.bindPopup(popup_405ffdd22fc9d3bd1da568b9b969b433)
+        ;
+
+        
+    
+    
+            var marker_8ec0e909cebd65f45e4f441826b258b6 = L.marker(
+                [1.439979, 103.8041],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_697b773a75cb2e76103836a2c34becb7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ca53b4075af50547469629dbc82dbf7 = $(`<div id="html_0ca53b4075af50547469629dbc82dbf7" style="width: 100.0%; height: 100.0%;">Woodlands Drive 62</div>`)[0];
+                popup_697b773a75cb2e76103836a2c34becb7.setContent(html_0ca53b4075af50547469629dbc82dbf7);
+            
+        
+
+        marker_8ec0e909cebd65f45e4f441826b258b6.bindPopup(popup_697b773a75cb2e76103836a2c34becb7)
+        ;
+
+        
+    
+    
+            var marker_d0ed46365b626eb524994ee520a68818 = L.marker(
+                [1.347033, 103.700726],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2e36a64d9b7a059996e8fec31c641951 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6cfad5b3da27d870d55f72e4246da79 = $(`<div id="html_a6cfad5b3da27d870d55f72e4246da79" style="width: 100.0%; height: 100.0%;">Jurong West Street 73</div>`)[0];
+                popup_2e36a64d9b7a059996e8fec31c641951.setContent(html_a6cfad5b3da27d870d55f72e4246da79);
+            
+        
+
+        marker_d0ed46365b626eb524994ee520a68818.bindPopup(popup_2e36a64d9b7a059996e8fec31c641951)
+        ;
+
+        
+    
+    
+            var marker_c838851a49bdf363ec44135c70f6ea29 = L.marker(
+                [1.35193, 103.72167],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_55ab1d63bfa629fd866d837a10d856ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_654b72ff75c056c693824d77a7bb9c77 = $(`<div id="html_654b72ff75c056c693824d77a7bb9c77" style="width: 100.0%; height: 100.0%;">Jurong West Street 42</div>`)[0];
+                popup_55ab1d63bfa629fd866d837a10d856ce.setContent(html_654b72ff75c056c693824d77a7bb9c77);
+            
+        
+
+        marker_c838851a49bdf363ec44135c70f6ea29.bindPopup(popup_55ab1d63bfa629fd866d837a10d856ce)
+        ;
+
+        
+    
+    
+            var marker_d75614bd0755338a7301f481358596bd = L.marker(
+                [1.301667, 103.76444],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_3920e473ce0269269325ba7d94192d97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e69b047d5208ad395624bf386428fe4c = $(`<div id="html_e69b047d5208ad395624bf386428fe4c" style="width: 100.0%; height: 100.0%;">West Coast Road</div>`)[0];
+                popup_3920e473ce0269269325ba7d94192d97.setContent(html_e69b047d5208ad395624bf386428fe4c);
+            
+        
+
+        marker_d75614bd0755338a7301f481358596bd.bindPopup(popup_3920e473ce0269269325ba7d94192d97)
+        ;
+
+        
+    
+    
+            var marker_8df7fd2cff9be27397a25523411a73fe = L.marker(
+                [1.343065, 103.919669],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_03f89e3cfe3431f68ac5b6aa38777e17 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8fc9fde95cb2efb1226d33dda60008c8 = $(`<div id="html_8fc9fde95cb2efb1226d33dda60008c8" style="width: 100.0%; height: 100.0%;">Bedok Reservoir</div>`)[0];
+                popup_03f89e3cfe3431f68ac5b6aa38777e17.setContent(html_8fc9fde95cb2efb1226d33dda60008c8);
+            
+        
+
+        marker_8df7fd2cff9be27397a25523411a73fe.bindPopup(popup_03f89e3cfe3431f68ac5b6aa38777e17)
+        ;
+
+        
+    
+    
+            var marker_19f319f9d1dbbddb497d763dd80c1dec = L.marker(
+                [1.415322, 103.728712],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e5c2ae36dec17f1a426bade31cb8f563 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6057bf77892bc81182cd4ab7db98123f = $(`<div id="html_6057bf77892bc81182cd4ab7db98123f" style="width: 100.0%; height: 100.0%;">Neo Tiew Lane 2</div>`)[0];
+                popup_e5c2ae36dec17f1a426bade31cb8f563.setContent(html_6057bf77892bc81182cd4ab7db98123f);
+            
+        
+
+        marker_19f319f9d1dbbddb497d763dd80c1dec.bindPopup(popup_e5c2ae36dec17f1a426bade31cb8f563)
+        ;
+
+        
+    
+    
+            var marker_f36c2aa677ce45171e4533a993f14f25 = L.marker(
+                [1.33813, 103.66303],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_79b001a9cd2ca9a3ef6a2da6e4eb900d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52e8d901570ad0ca1d09e1c4c73fb60f = $(`<div id="html_52e8d901570ad0ca1d09e1c4c73fb60f" style="width: 100.0%; height: 100.0%;">Tengeh Reservoir</div>`)[0];
+                popup_79b001a9cd2ca9a3ef6a2da6e4eb900d.setContent(html_52e8d901570ad0ca1d09e1c4c73fb60f);
+            
+        
+
+        marker_f36c2aa677ce45171e4533a993f14f25.bindPopup(popup_79b001a9cd2ca9a3ef6a2da6e4eb900d)
+        ;
+
+        
+    
+    
+            var marker_51c4f011818f2f5eb7f20a4f3c5851a3 = L.marker(
+                [1.383751, 103.658176],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_17a855fb6cfeefdaa15502737387e71a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d346d0c05f448e777294c8ead82caa28 = $(`<div id="html_d346d0c05f448e777294c8ead82caa28" style="width: 100.0%; height: 100.0%;">Poyan Reservoir</div>`)[0];
+                popup_17a855fb6cfeefdaa15502737387e71a.setContent(html_d346d0c05f448e777294c8ead82caa28);
+            
+        
+
+        marker_51c4f011818f2f5eb7f20a4f3c5851a3.bindPopup(popup_17a855fb6cfeefdaa15502737387e71a)
+        ;
+
+        
+    
+    
+            var marker_952e4e9ba889614626d27a1f8c705d28 = L.marker(
+                [1.421604, 103.681275],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e575b6b25724b2c683077928f27935da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38e71eb2460f4cc92f3f9c652699a58f = $(`<div id="html_38e71eb2460f4cc92f3f9c652699a58f" style="width: 100.0%; height: 100.0%;">Sarimbun Reservoir</div>`)[0];
+                popup_e575b6b25724b2c683077928f27935da.setContent(html_38e71eb2460f4cc92f3f9c652699a58f);
+            
+        
+
+        marker_952e4e9ba889614626d27a1f8c705d28.bindPopup(popup_e575b6b25724b2c683077928f27935da)
+        ;
+
+        
+    
+    
+            var marker_87e071851b717af4b35005b6897f1c12 = L.marker(
+                [1.350849, 103.785966],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_ba882375480b02a6f4d766045153687f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19d67b9a00af3c5b018229d4656354d0 = $(`<div id="html_19d67b9a00af3c5b018229d4656354d0" style="width: 100.0%; height: 100.0%;">Murnane Service Reservoir</div>`)[0];
+                popup_ba882375480b02a6f4d766045153687f.setContent(html_19d67b9a00af3c5b018229d4656354d0);
+            
+        
+
+        marker_87e071851b717af4b35005b6897f1c12.bindPopup(popup_ba882375480b02a6f4d766045153687f)
+        ;
+
+        
+    
+    
+            var marker_3ae2e63f5c33cd9ae4a982152fb83557 = L.marker(
+                [1.410542, 104.041394],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_689811ceabd79b51dba8dc614fe630fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46dceaf3f0585dd8ebb6999072aaefb8 = $(`<div id="html_46dceaf3f0585dd8ebb6999072aaefb8" style="width: 100.0%; height: 100.0%;">Pulau Tekong Reservoir</div>`)[0];
+                popup_689811ceabd79b51dba8dc614fe630fa.setContent(html_46dceaf3f0585dd8ebb6999072aaefb8);
+            
+        
+
+        marker_3ae2e63f5c33cd9ae4a982152fb83557.bindPopup(popup_689811ceabd79b51dba8dc614fe630fa)
+        ;
+
+        
+    
+    
+            var marker_86630ccb5e038bf7012235ed026aa778 = L.marker(
+                [1.401584, 103.808133],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_4d18c17b0c8878ec7ac2c3fbf78ffb75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a267798aa2d152ba8b03cdfd4b6543d7 = $(`<div id="html_a267798aa2d152ba8b03cdfd4b6543d7" style="width: 100.0%; height: 100.0%;">Seletar Reservoir</div>`)[0];
+                popup_4d18c17b0c8878ec7ac2c3fbf78ffb75.setContent(html_a267798aa2d152ba8b03cdfd4b6543d7);
+            
+        
+
+        marker_86630ccb5e038bf7012235ed026aa778.bindPopup(popup_4d18c17b0c8878ec7ac2c3fbf78ffb75)
+        ;
+
+        
+    
+    
+            var marker_c2b4972a45ca11a4f175918459f7041d = L.marker(
+                [1.361097, 103.68257],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_88d2d980580626a6cbfbde1e1a037ea2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11a28eeba49fcc502f4bac044d3b14f5 = $(`<div id="html_11a28eeba49fcc502f4bac044d3b14f5" style="width: 100.0%; height: 100.0%;">Lorong Danau</div>`)[0];
+                popup_88d2d980580626a6cbfbde1e1a037ea2.setContent(html_11a28eeba49fcc502f4bac044d3b14f5);
+            
+        
+
+        marker_c2b4972a45ca11a4f175918459f7041d.bindPopup(popup_88d2d980580626a6cbfbde1e1a037ea2)
+        ;
+
+        
+    
+    
+            var marker_91e3e93f8c3ea52b219d6ae638ef98ca = L.marker(
+                [1.305738, 103.878174],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_c6492324b9181303524c34c0404787be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28a9a45dd9d4d3078326735b469bfeeb = $(`<div id="html_28a9a45dd9d4d3078326735b469bfeeb" style="width: 100.0%; height: 100.0%;">Kallang Practice Track</div>`)[0];
+                popup_c6492324b9181303524c34c0404787be.setContent(html_28a9a45dd9d4d3078326735b469bfeeb);
+            
+        
+
+        marker_91e3e93f8c3ea52b219d6ae638ef98ca.bindPopup(popup_c6492324b9181303524c34c0404787be)
+        ;
+
+        
+    
+    
+            var marker_01bfe8c1dc8eb28fd2ee95adc05a0dc2 = L.marker(
+                [1.325746, 103.939691],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_86e5344c142fbbbff5c49b7c7be67429 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a3da52566aaa333935ea50f9a122b60 = $(`<div id="html_2a3da52566aaa333935ea50f9a122b60" style="width: 100.0%; height: 100.0%;">Bedok Stadium</div>`)[0];
+                popup_86e5344c142fbbbff5c49b7c7be67429.setContent(html_2a3da52566aaa333935ea50f9a122b60);
+            
+        
+
+        marker_01bfe8c1dc8eb28fd2ee95adc05a0dc2.bindPopup(popup_86e5344c142fbbbff5c49b7c7be67429)
+        ;
+
+        
+    
+    
+            var marker_d2a20f2141c44369694da3c1fd9ae7b1 = L.marker(
+                [1.310524, 103.763426],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_6b01860e47d573a7bed3e75f532a4dac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3a0191e9e68a0bdbf72726cee2019b3 = $(`<div id="html_d3a0191e9e68a0bdbf72726cee2019b3" style="width: 100.0%; height: 100.0%;">Clementi Stadium</div>`)[0];
+                popup_6b01860e47d573a7bed3e75f532a4dac.setContent(html_d3a0191e9e68a0bdbf72726cee2019b3);
+            
+        
+
+        marker_d2a20f2141c44369694da3c1fd9ae7b1.bindPopup(popup_6b01860e47d573a7bed3e75f532a4dac)
+        ;
+
+        
+    
+    
+            var marker_dc3c24e44ae3839d46e2d5b7be1e33bf = L.marker(
+                [1.368423, 103.885865],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_6518793192bae97a9c3ab4123c008814 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4ce6d9d7649fda9ef089fec4cc46738 = $(`<div id="html_b4ce6d9d7649fda9ef089fec4cc46738" style="width: 100.0%; height: 100.0%;">Hougang Stadium</div>`)[0];
+                popup_6518793192bae97a9c3ab4123c008814.setContent(html_b4ce6d9d7649fda9ef089fec4cc46738);
+            
+        
+
+        marker_dc3c24e44ae3839d46e2d5b7be1e33bf.bindPopup(popup_6518793192bae97a9c3ab4123c008814)
+        ;
+
+        
+    
+    
+            var marker_2c1fcaec17bb20971a3e0192e6ed3004 = L.marker(
+                [1.337859, 103.695383],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_eca57ceaacb8f51b8bdd9a229b4b264c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e75d3b1facf4b3af2e84765cd45fd786 = $(`<div id="html_e75d3b1facf4b3af2e84765cd45fd786" style="width: 100.0%; height: 100.0%;">Jurong West Stadium</div>`)[0];
+                popup_eca57ceaacb8f51b8bdd9a229b4b264c.setContent(html_e75d3b1facf4b3af2e84765cd45fd786);
+            
+        
+
+        marker_2c1fcaec17bb20971a3e0192e6ed3004.bindPopup(popup_eca57ceaacb8f51b8bdd9a229b4b264c)
+        ;
+
+        
+    
+    
+            var marker_3279d6952a647395085593aa8dd0f19d = L.marker(
+                [1.41457, 103.83106],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_9cdb799757b7bbcf51ad72f7036115c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_072939401a3b49e8b5916c33c249a9ee = $(`<div id="html_072939401a3b49e8b5916c33c249a9ee" style="width: 100.0%; height: 100.0%;">Yishun Walk</div>`)[0];
+                popup_9cdb799757b7bbcf51ad72f7036115c1.setContent(html_072939401a3b49e8b5916c33c249a9ee);
+            
+        
+
+        marker_3279d6952a647395085593aa8dd0f19d.bindPopup(popup_9cdb799757b7bbcf51ad72f7036115c1)
+        ;
+
+        
+    
+    
+            var marker_0dc173f55e455d0b39b999f894656c83 = L.marker(
+                [1.36777, 103.982262],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_8c742cd4adaa0bfba65f991c66bb0c4f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b63ee9d7cafd99b7b2c37f9bec93e534 = $(`<div id="html_b63ee9d7cafd99b7b2c37f9bec93e534" style="width: 100.0%; height: 100.0%;">Changi Meteorological Station</div>`)[0];
+                popup_8c742cd4adaa0bfba65f991c66bb0c4f.setContent(html_b63ee9d7cafd99b7b2c37f9bec93e534);
+            
+        
+
+        marker_0dc173f55e455d0b39b999f894656c83.bindPopup(popup_8c742cd4adaa0bfba65f991c66bb0c4f)
+        ;
+
+        
+    
+    
+            var marker_08e7a215021dfcc34b6243770a7c9e76 = L.marker(
+                [1.372566, 103.724358],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_63f465cc0a2b2c551359a1d5647a18b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf4ff09b1e0907783f16da50bfcf6861 = $(`<div id="html_bf4ff09b1e0907783f16da50bfcf6861" style="width: 100.0%; height: 100.0%;">Old Choa Chu Kang Road</div>`)[0];
+                popup_63f465cc0a2b2c551359a1d5647a18b2.setContent(html_bf4ff09b1e0907783f16da50bfcf6861);
+            
+        
+
+        marker_08e7a215021dfcc34b6243770a7c9e76.bindPopup(popup_63f465cc0a2b2c551359a1d5647a18b2)
+        ;
+
+        
+    
+    
+            var marker_2ab8714165a5d840b2c99284a895cf9a = L.marker(
+                [1.2571, 103.698],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_085c47a75420fdc86069520186f50695 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06aab6ef45ac43b14def46946f02a40c = $(`<div id="html_06aab6ef45ac43b14def46946f02a40c" style="width: 100.0%; height: 100.0%;">Sakra Road (Jurong Island)</div>`)[0];
+                popup_085c47a75420fdc86069520186f50695.setContent(html_06aab6ef45ac43b14def46946f02a40c);
+            
+        
+
+        marker_2ab8714165a5d840b2c99284a895cf9a.bindPopup(popup_085c47a75420fdc86069520186f50695)
+        ;
+
+        
+    
+    
+            var marker_1067e9bf4e8319b684ba34120fd872b5 = L.marker(
+                [1.433789, 103.780731],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_329ad81bd8bd6a1d43a8f2968c8c128b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3877588d49f849591cc6d647234e871 = $(`<div id="html_a3877588d49f849591cc6d647234e871" style="width: 100.0%; height: 100.0%;">Woodlands Stadium</div>`)[0];
+                popup_329ad81bd8bd6a1d43a8f2968c8c128b.setContent(html_a3877588d49f849591cc6d647234e871);
+            
+        
+
+        marker_1067e9bf4e8319b684ba34120fd872b5.bindPopup(popup_329ad81bd8bd6a1d43a8f2968c8c128b)
+        ;
+
+        
+    
+    
+            var marker_75b6424059ec17d6c6008e4d415b8039 = L.marker(
+                [1.354825, 103.852219],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_8e786b398c9045e2af9a6aa3cd4b012b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f2d40b0412d4329095bdf9f35642513 = $(`<div id="html_9f2d40b0412d4329095bdf9f35642513" style="width: 100.0%; height: 100.0%;">Bishan Stadium</div>`)[0];
+                popup_8e786b398c9045e2af9a6aa3cd4b012b.setContent(html_9f2d40b0412d4329095bdf9f35642513);
+            
+        
+
+        marker_75b6424059ec17d6c6008e4d415b8039.bindPopup(popup_8e786b398c9045e2af9a6aa3cd4b012b)
+        ;
+
+        
+    
+    
+            var marker_bf0e88c2a83770557754024804d512e6 = L.marker(
+                [1.263757, 103.616417],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_7f781629e74e6e212d84e525626b6419 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8311f6106bd645d31306555d7dc0f8fd = $(`<div id="html_8311f6106bd645d31306555d7dc0f8fd" style="width: 100.0%; height: 100.0%;">Tuas Terminal Gateway</div>`)[0];
+                popup_7f781629e74e6e212d84e525626b6419.setContent(html_8311f6106bd645d31306555d7dc0f8fd);
+            
+        
+
+        marker_bf0e88c2a83770557754024804d512e6.bindPopup(popup_7f781629e74e6e212d84e525626b6419)
+        ;
+
+        
+    
+    
+            var marker_95b36ce488e2ede46a2f4984f145d8ef = L.marker(
+                [1.390524, 103.749664],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_0f6a2e80b24feda8996e063f67e0e417 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9bde57173ee1a8a2c982bfe5b305444c = $(`<div id="html_9bde57173ee1a8a2c982bfe5b305444c" style="width: 100.0%; height: 100.0%;">Choa Chu Kang Stadium</div>`)[0];
+                popup_0f6a2e80b24feda8996e063f67e0e417.setContent(html_9bde57173ee1a8a2c982bfe5b305444c);
+            
+        
+
+        marker_95b36ce488e2ede46a2f4984f145d8ef.bindPopup(popup_0f6a2e80b24feda8996e063f67e0e417)
+        ;
+
+        
+    
+    
+            var marker_a3f38832d8e711ed30f03429581dfc1f = L.marker(
+                [1.382564, 103.84619],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_d777bb426090797dc100ea584229c58c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6188d793b477be1acd442b688351542a = $(`<div id="html_6188d793b477be1acd442b688351542a" style="width: 100.0%; height: 100.0%;">Yio Chu Kang Stadium</div>`)[0];
+                popup_d777bb426090797dc100ea584229c58c.setContent(html_6188d793b477be1acd442b688351542a);
+            
+        
+
+        marker_a3f38832d8e711ed30f03429581dfc1f.bindPopup(popup_d777bb426090797dc100ea584229c58c)
+        ;
+
+        
+    
+    
+            var marker_c40d5e181902e846d23cde18da3c876a = L.marker(
+                [1.249504, 103.819178],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_01989414a813cf9f2f9c0e27341c9cf6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34acf0bc88ee0693e4bb1bc214c9bead = $(`<div id="html_34acf0bc88ee0693e4bb1bc214c9bead" style="width: 100.0%; height: 100.0%;">Palawan Green (Sentosa)</div>`)[0];
+                popup_01989414a813cf9f2f9c0e27341c9cf6.setContent(html_34acf0bc88ee0693e4bb1bc214c9bead);
+            
+        
+
+        marker_c40d5e181902e846d23cde18da3c876a.bindPopup(popup_01989414a813cf9f2f9c0e27341c9cf6)
+        ;
+
+        
+    
+    
+            var marker_b574dbb4467be45acde5be9464913093 = L.marker(
+                [1.410469, 103.904965],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_831ee117f627a129f60d60b633335b91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2e31f93431d0b7a6089fcc547e4fc28 = $(`<div id="html_a2e31f93431d0b7a6089fcc547e4fc28" style="width: 100.0%; height: 100.0%;">Punggol North</div>`)[0];
+                popup_831ee117f627a129f60d60b633335b91.setContent(html_a2e31f93431d0b7a6089fcc547e4fc28);
+            
+        
+
+        marker_b574dbb4467be45acde5be9464913093.bindPopup(popup_831ee117f627a129f60d60b633335b91)
+        ;
+
+        
+    
+    
+            var marker_c4539c3898b86ce9758a813d2a5c37f0 = L.marker(
+                [1.322506, 103.80139],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_e616413f2d817ef19707c40b559399e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fa9ed73f907ccb9029a47d9f6d0107f = $(`<div id="html_0fa9ed73f907ccb9029a47d9f6d0107f" style="width: 100.0%; height: 100.0%;">Coronation Road</div>`)[0];
+                popup_e616413f2d817ef19707c40b559399e8.setContent(html_0fa9ed73f907ccb9029a47d9f6d0107f);
+            
+        
+
+        marker_c4539c3898b86ce9758a813d2a5c37f0.bindPopup(popup_e616413f2d817ef19707c40b559399e8)
+        ;
+
+        
+    
+    
+            var marker_dc4cfd4f427176ff67bd945e7d8c215e = L.marker(
+                [1.286011, 103.846989],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_42be9bd2a8de39cca0cc50b3ce20d82d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90cae73900557e95905b7a5c6ab62902 = $(`<div id="html_90cae73900557e95905b7a5c6ab62902" style="width: 100.0%; height: 100.0%;">Hong Lim Park</div>`)[0];
+                popup_42be9bd2a8de39cca0cc50b3ce20d82d.setContent(html_90cae73900557e95905b7a5c6ab62902);
+            
+        
+
+        marker_dc4cfd4f427176ff67bd945e7d8c215e.bindPopup(popup_42be9bd2a8de39cca0cc50b3ce20d82d)
+        ;
+
+        
+    
+    
+            var marker_027f5912983ef1c7808cd9458c3587ad = L.marker(
+                [1.353835, 103.938823],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_0c1038968cbd9fad877b3e485fdd1f91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11813be299b3dbc140c804fc35e8a77f = $(`<div id="html_11813be299b3dbc140c804fc35e8a77f" style="width: 100.0%; height: 100.0%;">Tampines Central Park</div>`)[0];
+                popup_0c1038968cbd9fad877b3e485fdd1f91.setContent(html_11813be299b3dbc140c804fc35e8a77f);
+            
+        
+
+        marker_027f5912983ef1c7808cd9458c3587ad.bindPopup(popup_0c1038968cbd9fad877b3e485fdd1f91)
+        ;
+
+        
+    
+    
+            var marker_03a0c28fd5f162cc2a9275ca4cd50353 = L.marker(
+                [1.321182, 103.819737],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_2fad063515d8ed0a8f74d762fef5e9cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e06b41ac244e34d4a3ec2f3697994b43 = $(`<div id="html_e06b41ac244e34d4a3ec2f3697994b43" style="width: 100.0%; height: 100.0%;">MOE (Evans) Stadium</div>`)[0];
+                popup_2fad063515d8ed0a8f74d762fef5e9cc.setContent(html_e06b41ac244e34d4a3ec2f3697994b43);
+            
+        
+
+        marker_03a0c28fd5f162cc2a9275ca4cd50353.bindPopup(popup_2fad063515d8ed0a8f74d762fef5e9cc)
+        ;
+
+        
+    
+    
+            var marker_ed5ba451b6ea6cad0754d7df05318ec2 = L.marker(
+                [1.344713, 103.749078],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_6162ac04310a3682b35a5fc0ae6b4fce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b4316b90d0fa324becd4ff273691205 = $(`<div id="html_8b4316b90d0fa324becd4ff273691205" style="width: 100.0%; height: 100.0%;">Bukit Batok Swimming Complex</div>`)[0];
+                popup_6162ac04310a3682b35a5fc0ae6b4fce.setContent(html_8b4316b90d0fa324becd4ff273691205);
+            
+        
+
+        marker_ed5ba451b6ea6cad0754d7df05318ec2.bindPopup(popup_6162ac04310a3682b35a5fc0ae6b4fce)
+        ;
+
+        
+    
+    
+            var marker_2d8fb09f1345e972b3986f54733f7cf0 = L.marker(
+                [1.382559, 103.898526],
+                {
+  "radius": 30,
+  "color": "red",
+  "fill": true,
+  "fillColor": "red",
+}
+            ).addTo(map_779732e80509069188b0e39860b9da40);
+        
+    
+        var popup_bb87e516c2a6aaef9ffc123d9c0fa371 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e40ebbff24806768685c4a12a93ea69b = $(`<div id="html_e40ebbff24806768685c4a12a93ea69b" style="width: 100.0%; height: 100.0%;">Sengkang East Avenue</div>`)[0];
+                popup_bb87e516c2a6aaef9ffc123d9c0fa371.setContent(html_e40ebbff24806768685c4a12a93ea69b);
+            
+        
+
+        marker_2d8fb09f1345e972b3986f54733f7cf0.bindPopup(popup_bb87e516c2a6aaef9ffc123d9c0fa371)
+        ;
+
+        
+    
+</script>
+</html>
